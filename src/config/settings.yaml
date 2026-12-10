@@ -1,0 +1,20 @@
+embedding:
+  model_name: BAAI/bge-small-en-v1.5
+  batch_size: 64
+
+
+chunking:
+  chunk_size: 500 # tokens mein
+  chunk_overlap: 80 # tokens mein
+  min_chars: 30 # isse chhote pages skip
+
+retrieval:
+  top_k: 5
+
+paths:
+  raw: data/raw
+  cleaned: data/cleaned
+  chunks: data/chunks/chunks.jsonl
+  embeddings: data/embeddings/doc_vecs.npy
+  index: vectorstore/index.faiss
+  index_meta: vectorstore/index_meta.json

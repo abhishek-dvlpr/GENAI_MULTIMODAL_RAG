@@ -1,0 +1,8 @@
+pypdf
+python-docx
+pandas
+sentence-transformers
+faiss-cpu
+langchain-text-splitters
+pyyaml
+requests

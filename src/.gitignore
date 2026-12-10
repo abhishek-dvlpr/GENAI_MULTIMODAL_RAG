@@ -1,0 +1,45 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ---- Virtual env ----
+.venv/
+venv/
+env/
+
+# ---- Secrets (API keys kabhi commit mat karo) ----
+.env
+.env.*
+*.key
+
+# ---- OS / editor ----
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# ---- Data: raw files bade hain, repo mein nahi ----
+data/raw/*
+!data/raw/.gitkeep
+
+# ---- Generated: ingest dobara chala ke ban jaate hain ----
+data/cleaned/*
+!data/cleaned/.gitkeep
+data/embeddings/*
+!data/embeddings/.gitkeep
+
+# ---- Models / logs ----
+models/*
+!models/.gitkeep
+logs/*
+!logs/.gitkeep
+*.log
+
+# ---- Keep (deliverables) ----
+# vectorstore/index.faiss, vectorstore/index_meta.json
+# aur data/chunks/chunks.jsonl commit hote hain:
+# index.faiss Day 1 ka deliverable hai, aur bina chunks.jsonl ke
+# index se text wapas nahi milta.
