@@ -1,0 +1,35 @@
+[
+  {"question": "What happens to a personal loan application if the credit score is below 650?",
+   "expected_source": "personal_loan_policy.docx", "expected_page": null,
+   "answer": "It goes to manual review by a senior credit officer."},
+  {"question": "Who has to approve a personal loan above 15 lakh rupees?",
+   "expected_source": "personal_loan_policy.docx", "expected_page": null,
+   "answer": "The Chief Risk Officer."},
+
+  {"question": "What was Downer's total revenue for the year ended 30 June 2022?",
+   "expected_source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md", "expected_page": null,
+   "answer": "$12.0 billion, down 2.0%."},
+  {"question": "Who is the Managing Director and CEO of Downer, and since when?",
+   "expected_source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md", "expected_page": null,
+   "answer": "Grant Fenn, CEO since July 2010."},
+  {"question": "Why did Downer's net assets fall in FY2022?",
+   "expected_source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md", "expected_page": null,
+   "answer": "Mainly $142.6 million of share buybacks and $171.4 million of dividends paid."},
+
+  {"question": "What were Medallion Financial's total assets at the end of 2022?",
+   "expected_source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf", "expected_page": 6,
+   "answer": "$2.3 billion (up from $1.9 billion in 2021)."},
+  {"question": "What share of Medallion's interest income came from recreation lending in 2022?",
+   "expected_source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf", "expected_page": 7,
+   "answer": "71%."},
+  {"question": "How much did Medallion originate in strategic partnership loans in 2022?",
+   "expected_source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf", "expected_page": 9,
+   "answer": "$49.5 million (vs $11.0 million in 2021)."},
+
+  {"question": "Which company does Andrew Goodman work for?",
+   "expected_source": "customers-1000.csv", "expected_page": null,
+   "answer": "Stewart-Flynn."},
+  {"question": "In which country is the customer Devin Jefferson?",
+   "expected_source": "customers-1000.csv", "expected_page": null,
+   "answer": "Argentina."}
+]
