@@ -1,3 +1,4 @@
+import csv
 import json
 from pathlib import Path
 
@@ -14,6 +15,21 @@ def load_config(path="config/settings.yaml"):
     # Read settings.yaml and return it as a dict (paths, chunk size, model)
     with open(path, encoding="utf-8") as f:
         return yaml.safe_load(f)    # safe_load only reads data; it never runs code
+
+def load_metadata(path: str) -> dict:
+    # Read data/metadata.csv into {source: {type, year, company}}
+    meta = {}
+    if not Path(path).exists():
+        print(f"No metadata file at {path}; using file extension as type")
+        return meta
+    with open(path, encoding="utf-8") as f:
+        for row in csv.DictReader(f):
+            meta[row["source"].strip()] = {
+                "type": (row.get("type") or "").strip().lower() or None,   # lowercase so filters match
+                "year": (row.get("year") or "").strip() or None,           # keep year as a string
+                "company": (row.get("company") or "").strip() or None,
+            }
+    return meta
 
 
 def type_from_extension(path: Path) -> dict:
@@ -34,51 +50,61 @@ def build_chunks(cfg: dict, embedder: Embedder) -> list:
     # Load every file in data/raw/, clean it, split it into chunks, and attach metadata
     raw_dir = Path(cfg["paths"]["raw"])
     cleaned_dir = Path(cfg["paths"]["cleaned"])
-    cleaned_dir.mkdir(parents=True, exist_ok=True)              # create data/cleaned/ if missing
+    cleaned_dir.mkdir(parents=True, exist_ok=True)
     splitter = make_splitter(embedder, cfg)
-    min_chars = cfg["chunking"]["min_chars"]                     # shorter text is treated as empty
+    min_chars = cfg["chunking"]["min_chars"]
+    min_tokens = cfg["chunking"].get("min_chunk_tokens", 0)               # NEW: drop tiny fragments
+    metadata = load_metadata(cfg["paths"].get("metadata", "data/metadata.csv"))  # NEW
 
     chunks = []
-    for path in sorted(raw_dir.rglob("*")):                      # all files in all subfolders; sorted = same order every run
-        if not path.is_file():                                   # skip folders
+    for path in sorted(raw_dir.rglob("*")):
+        if not path.is_file():
             continue
-        records = load_file(path)                                # list of {"text", "page"} dicts
-        if not records:                                          # unsupported extension
+        records = load_file(path)
+        if not records:
             print(f"SKIP (unsupported): {path}")
             continue
 
-        rel = path.relative_to(raw_dir).as_posix()                # path inside raw/, e.g. "pdf/report.pdf" (unique source name)
-        file_tags = type_from_extension(path)                     # {"type": "pdf"}
-        cleaned_pages = []                                        # cleaned text, saved later for checking
+        rel = path.relative_to(raw_dir).as_posix()
+        file_type = path.suffix.lstrip(".").lower()                         # pdf, md, csv, docx
+        doc_meta = metadata.get(rel, {})                                     # NEW: row from metadata.csv
+        if not doc_meta:
+            print(f"NO METADATA: {rel} (type falls back to '{file_type}')")
+        doc_type = doc_meta.get("type") or file_type
+        year = doc_meta.get("year")
+        company = doc_meta.get("company")
+        cleaned_pages = []
 
-        for rec_no, rec in enumerate(records):                    # one record = one page (PDF) or one block (CSV, DOCX, TXT)
+        for rec_no, rec in enumerate(records):
             text = clean_text(rec["text"])
-            if len(text) < min_chars:                             # empty page, often a scanned image
+            if len(text) < min_chars:
                 print(f"EMPTY page {rec['page']} in {rel} (scanned? OCR on Day 3)")
                 continue
             cleaned_pages.append(text)
 
-            # Use the page number if there is one, else the record number (CSV, DOCX, TXT)
             part = f"p{rec['page']}" if rec["page"] else f"r{rec_no}"
-            for i, piece in enumerate(splitter.split_text(text)):  # split this page/record into chunks
+            for i, piece in enumerate(splitter.split_text(text)):
+                n_tokens = embedder.count_tokens(piece)
+                if n_tokens < min_tokens:                                    # NEW: skip tiny leftovers
+                    continue
                 chunks.append({
-                    "chunk_id": f"{rel}::{part}::c{i}",            # stable id: file + page/record + chunk number
-                    "text": piece,                                 # the chunk text that gets embedded
-                    "source": rel,                                 # file it came from, used for citations
-                    "file_type": path.suffix.lstrip(".").lower(),  # pdf, md, csv, docx, txt
-                    "page": rec["page"],                           # page number, None if the format has no pages
-                    "chunk_index": i,                              # position of the chunk within this page/record
-                    "n_tokens": embedder.count_tokens(piece),      # chunk size in model tokens
-                    **file_tags,                                   # adds "type"
-                    "tags": [t for t in file_tags.values() if t],  # tag list, e.g. ["pdf"]
+                    "chunk_id": f"{rel}::{part}::c{i}",
+                    "text": piece,
+                    "source": rel,
+                    "file_type": file_type,
+                    "page": rec["page"],
+                    "chunk_index": i,
+                    "n_tokens": n_tokens,
+                    "type": doc_type,                                        # NEW: e.g. policy, annual_report
+                    "year": year,                                            # NEW: e.g. "2024", or None
+                    "company": company,                                      # NEW
+                    "tags": [t for t in (doc_type, year, company) if t],     # e.g. ["policy", "2024", "Demo Finance Ltd"]
                 })
 
-        # Save the cleaned text so you can open it and check extraction quality
-        out = cleaned_dir / (rel.replace("/", "__") + ".txt")     # "pdf/report.pdf" -> "pdf__report.pdf.txt"
+        out = cleaned_dir / (rel.replace("/", "__") + ".txt")
         out.write_text("\n\n----- PAGE -----\n\n".join(cleaned_pages), encoding="utf-8")
 
     return chunks
-
 
 def save_chunks(chunks: list, path: str):
     # Save all chunks to a JSON Lines file: one chunk (text + metadata) per line

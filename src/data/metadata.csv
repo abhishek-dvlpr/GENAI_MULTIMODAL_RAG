@@ -1,0 +1,14 @@
+source,type,year,company
+csv/customers-1000.csv,customer_data,,
+csv/organizations-1000.csv,organization_data,,
+docx/personal_loan_policy.docx,policy,2024,Demo Finance Ltd
+markdown/0279901b645e568591ad95dac2c2bf939ef0c00d.md,annual_report,2022,ACRES Commercial Realty Corp.
+markdown/0981826b4b43a88920f3e01c71ae73539bab84cc.md,annual_report,2022,Aptevo Therapeutics Inc.
+markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md,annual_report,2022,Downer EDI Limited
+markdown/0c0faea14d108e1617f2d6d2a7c1aae04eb88fe0.md,annual_report,2022,Odyssey Gold Ltd
+markdown/0f111d244aee3d976684995a222fa177a64571c4.md,annual_report,2022,NextNav Inc.
+pdf/105688726e097505beef4934896193ac51295037.pdf,annual_report,2022,Peako Limited
+pdf/12bff07b957b1c8f8cad9d917ca18005720cce9b.pdf,annual_report,2022,Mosaic Brands Limited
+pdf/13999998018cc53440310d94a26d1e8957e2277f.pdf,annual_report,2022,"Aurora Innovation, Inc."
+pdf/14fa568899745270c4ff2c10073f97f2c2e7764b.pdf,annual_report,2022,Crombie REIT
+pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf,annual_report,2022,Medallion Financial Corp.

@@ -7,6 +7,8 @@ chunking:
   chunk_size: 500 # tokens mein
   chunk_overlap: 80 # tokens mein
   min_chars: 30 # isse chhote pages skip
+  min_chunk_tokens: 30   # skip chunks smaller than this
+
 
 retrieval:
   top_k: 5
@@ -18,3 +20,4 @@ paths:
   embeddings: data/embeddings/doc_vecs.npy
   index: vectorstore/index.faiss
   index_meta: vectorstore/index_meta.json
+  metadata: data/metadata.csv
