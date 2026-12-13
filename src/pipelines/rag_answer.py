@@ -1,45 +1,58 @@
-import sys
-import time
+import argparse
 
 from generator.llm_client import LLMClient
-from retriever.query_engine import QueryEngine
+from pipelines.context_builder import ContextBuilder
+from retriever.hybrid_retriever import HybridRetriever
+
+REFUSAL = "I could not find this in the documents."               # must match the prompt exactly
 
 
-def build_context(results) -> str:
-    # Turn retrieved chunks into one numbered text block, each labelled with its source
-    # so the LLM can cite where every fact came from
-    blocks = []
-    for n, r in enumerate(results, start=1):                 # number chunks [1], [2], ...
-        # "file, page N" for PDFs; just the file name for formats without pages
-        where = f"{r['source']}, page {r['page']}" if r["page"] else r["source"]
-        blocks.append(f"[{n}] ({where})\n{r['text']}")
-    return "\n\n".join(blocks)                               # blank line between chunks
+class RAGPipeline:
+    # Day 2 flow: hybrid retrieve -> rerank -> context builder -> LLM
+    def __init__(self, prompt_path="prompts/rag_answer.txt"):
+        self.retriever = HybridRetriever()                         # loads embedder, FAISS, BM25, reranker once
+        self.builder = ContextBuilder(self.retriever.embedder.count_tokens)
+        self.llm = LLMClient()
+        with open(prompt_path, encoding="utf-8") as f:
+            self.template = f.read()
 
+    def answer(self, question: str, filters: dict = None) -> dict:
+        chunks = self.retriever.search(question, filters=filters)  # 1. retrieve + rerank
+        ctx = self.builder.build(chunks)                           # 2. threshold + budget + numbering
 
-def answer(question: str, engine: QueryEngine, llm: LLMClient) -> dict:
-    # Full RAG loop: retrieve -> augment -> generate
-    results = engine.search(question)                        # 1. Retrieve: top-k most similar chunks
+        # Nothing relevant survived: refuse without calling the LLM
+        if not ctx["sources"]:
+            return {"answer": REFUSAL, "sources": [], "dropped": ctx["dropped"], "tokens": 0}
 
-    with open("prompts/rag_answer.txt", encoding="utf-8") as f:
-        template = f.read()                                  # prompt rules kept in a file, not in code
-    # 2. Augment: fill the {context} and {question} placeholders in the template
-    prompt = template.format(context=build_context(results), question=question)
-
-    reply = llm.generate(prompt)                             # 3. Generate: send the prompt to the LLM (phi3 via Ollama)
-    # Return chunk ids too, so we can later check the answer really came from them (Day 5)
-    return {"answer": reply, "sources": [r["chunk_id"] for r in results]}
+        prompt = self.template.format(context=ctx["context"], question=question)  # 3. augment
+        reply = self.llm.generate(prompt)                          # 4. generate
+        return {"answer": reply, "sources": ctx["sources"], "dropped": ctx["dropped"],
+                "tokens": ctx["total_tokens"]}
 
 
 if __name__ == "__main__":
-    # Run from src/:  python -m pipelines.rag_answer "your question"
-    q = " ".join(sys.argv[1:]) or "How does credit underwriting work?"   # default question
-    start_time = time.perf_counter()
-    out = answer(q, QueryEngine(), LLMClient())              # load retriever + LLM client, then ask
-    end_time = time.perf_counter()
-    print(f"\nExecution Time: {end_time - start_time:.2f} seconds")
-    print("\n" + "=" * 80 + "\n")
-    print(f"\nQuestion: {q}\n")
+    # Run from src/:
+    #   python -m pipelines.rag_answer "Explain how credit underwriting works" --type policy --year 2024
+    p = argparse.ArgumentParser()
+    p.add_argument("question", nargs="*")
+    p.add_argument("--type")
+    p.add_argument("--year")
+    p.add_argument("--company")
+    args = p.parse_args()
+
+    question = " ".join(args.question) or "Explain how credit underwriting works"
+    filters = {k: v for k, v in {"type": args.type, "year": args.year, "company": args.company}.items() if v}
+
+    out = RAGPipeline().answer(question, filters or None)
+    print(f"Question: {question} | filters: {filters or None}\n")
     print(out["answer"])
-    print("\nSources:")
-    for n, s in enumerate(out["sources"], start=1):
-        print(f"  [{n}] {s}")      # [n] wahi number jo answer mein aata hai
+    print(f"\nSources ({out['tokens']} context tokens):")
+    for s in out["sources"]:
+        page = f" page {s['page']}" if s["page"] is not None else ""
+        company = f" | {s['company']}" if s.get("company") else ""
+        print(f"  [{s['n']}] {s['source']}{page}{company} ({s.get('type')}, {s.get('year')}) "
+              f"| rerank={s['rerank_score']} found_by={s['found_by']}")
+    if out["dropped"]:
+        print("Dropped:")
+        for d in out["dropped"]:
+            print(f"  {d['chunk_id']}: {d['reason']}")

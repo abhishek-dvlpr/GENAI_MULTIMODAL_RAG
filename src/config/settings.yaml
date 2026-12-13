@@ -32,3 +32,7 @@ reranker:
   candidates: 20
 
 near_dup_threshold: 0.95
+
+context:
+  max_tokens: 2500
+  min_rerank_score: -5
