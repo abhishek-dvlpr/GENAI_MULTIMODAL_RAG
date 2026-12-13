@@ -1,35 +1,216 @@
 [
-  {"question": "What happens to a personal loan application if the credit score is below 650?",
-   "expected_source": "personal_loan_policy.docx", "expected_page": null,
-   "answer": "It goes to manual review by a senior credit officer."},
-  {"question": "Who has to approve a personal loan above 15 lakh rupees?",
-   "expected_source": "personal_loan_policy.docx", "expected_page": null,
-   "answer": "The Chief Risk Officer."},
-
-  {"question": "What was Downer's total revenue for the year ended 30 June 2022?",
-   "expected_source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md", "expected_page": null,
-   "answer": "$12.0 billion, down 2.0%."},
-  {"question": "Who is the Managing Director and CEO of Downer, and since when?",
-   "expected_source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md", "expected_page": null,
-   "answer": "Grant Fenn, CEO since July 2010."},
-  {"question": "Why did Downer's net assets fall in FY2022?",
-   "expected_source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md", "expected_page": null,
-   "answer": "Mainly $142.6 million of share buybacks and $171.4 million of dividends paid."},
-
-  {"question": "What were Medallion Financial's total assets at the end of 2022?",
-   "expected_source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf", "expected_page": 6,
-   "answer": "$2.3 billion (up from $1.9 billion in 2021)."},
-  {"question": "What share of Medallion's interest income came from recreation lending in 2022?",
-   "expected_source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf", "expected_page": 7,
-   "answer": "71%."},
-  {"question": "How much did Medallion originate in strategic partnership loans in 2022?",
-   "expected_source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf", "expected_page": 9,
-   "answer": "$49.5 million (vs $11.0 million in 2021)."},
-
-  {"question": "Which company does Andrew Goodman work for?",
-   "expected_source": "customers-1000.csv", "expected_page": null,
-   "answer": "Stewart-Flynn."},
-  {"question": "In which country is the customer Devin Jefferson?",
-   "expected_source": "customers-1000.csv", "expected_page": null,
-   "answer": "Argentina."}
+  {
+    "question": "What happens to a personal loan application if the credit score is below 650?",
+    "expected_source": "docx/personal_loan_policy.docx",
+    "expected_page": null,
+    "difficulty": "easy",
+    "answer": "It goes to manual review by a senior credit officer."
+  },
+  {
+    "question": "Who has to approve a personal loan above 15 lakh rupees?",
+    "expected_source": "docx/personal_loan_policy.docx",
+    "expected_page": null,
+    "difficulty": "easy",
+    "answer": "The Chief Risk Officer."
+  },
+  {
+    "question": "What was Downer's total revenue for the year ended 30 June 2022?",
+    "expected_source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md",
+    "expected_page": null,
+    "difficulty": "easy",
+    "answer": "$12.0 billion, down 2.0%."
+  },
+  {
+    "question": "Who is the Managing Director and CEO of Downer, and since when?",
+    "expected_source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md",
+    "expected_page": null,
+    "difficulty": "easy",
+    "answer": "Grant Fenn, CEO since July 2010."
+  },
+  {
+    "question": "Why did Downer's net assets fall in FY2022?",
+    "expected_source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md",
+    "expected_page": null,
+    "difficulty": "easy",
+    "answer": "Mainly $142.6 million of share buybacks and $171.4 million of dividends paid."
+  },
+  {
+    "question": "What were Medallion Financial's total assets at the end of 2022?",
+    "expected_source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+    "expected_page": 6,
+    "difficulty": "easy",
+    "answer": "$2.3 billion (up from $1.9 billion in 2021)."
+  },
+  {
+    "question": "What share of Medallion's interest income came from recreation lending in 2022?",
+    "expected_source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+    "expected_page": 7,
+    "difficulty": "easy",
+    "answer": "71%."
+  },
+  {
+    "question": "How much did Medallion originate in strategic partnership loans in 2022?",
+    "expected_source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+    "expected_page": 9,
+    "difficulty": "easy",
+    "answer": "$49.5 million (vs $11.0 million in 2021)."
+  },
+  {
+    "question": "Which company does Andrew Goodman work for?",
+    "expected_source": "csv/customers-1000.csv",
+    "expected_page": null,
+    "difficulty": "easy",
+    "answer": "Stewart-Flynn."
+  },
+  {
+    "question": "In which country is the customer Devin Jefferson?",
+    "expected_source": "csv/customers-1000.csv",
+    "expected_page": null,
+    "difficulty": "easy",
+    "answer": "Argentina."
+  },
+  {
+    "question": "What is the processing fee?",
+    "expected_source": "docx/personal_loan_policy.docx",
+    "expected_page": null,
+    "difficulty": "hard",
+    "why_hard": "vague; many annual reports mention fees",
+    "answer": "2% of the loan amount, minimum Rs 2,000."
+  },
+  {
+    "question": "What is the FOIR limit?",
+    "expected_source": "docx/personal_loan_policy.docx",
+    "expected_page": null,
+    "difficulty": "hard",
+    "why_hard": "rare acronym; embeddings know little about it",
+    "answer": "Total EMI must not exceed 50% of net monthly income."
+  },
+  {
+    "question": "How many months can I take to repay a loan if my score is 720?",
+    "expected_source": "docx/personal_loan_policy.docx",
+    "expected_page": null,
+    "difficulty": "hard",
+    "why_hard": "answer is a table row; words differ (repay vs tenure)",
+    "answer": "48 months (score band 700 to 749)."
+  },
+  {
+    "question": "Which customer has the ID 7E044bcbEedBB85?",
+    "expected_source": "csv/customers-1000.csv",
+    "expected_page": null,
+    "difficulty": "hard",
+    "why_hard": "random ID string has no meaning for embeddings",
+    "answer": "John Rhodes."
+  },
+  {
+    "question": "Whose email is tdaniels@cordova-baird.net?",
+    "expected_source": "csv/customers-1000.csv",
+    "expected_page": null,
+    "difficulty": "hard",
+    "why_hard": "exact email match",
+    "answer": "Devin Jefferson."
+  },
+  {
+    "question": "Which company trades under the ticker MFIN?",
+    "expected_source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+    "expected_page": 1,
+    "difficulty": "hard",
+    "why_hard": "ticker code",
+    "answer": "Medallion Financial Corp."
+  },
+  {
+    "question": "Which company has ABN 96 003 321 579?",
+    "expected_source": "pdf/12bff07b957b1c8f8cad9d917ca18005720cce9b.pdf",
+    "expected_page": 2,
+    "difficulty": "hard",
+    "why_hard": "number-only query",
+    "answer": "Mosaic Brands Limited."
+  },
+  {
+    "question": "Where is Aurora Innovation's head office?",
+    "expected_source": "pdf/13999998018cc53440310d94a26d1e8957e2277f.pdf",
+    "expected_page": 1,
+    "difficulty": "hard",
+    "why_hard": "answer sits in a dense legal cover page",
+    "answer": "1654 Smallman St., Pittsburgh, Pennsylvania."
+  },
+  {
+    "question": "What share of Medallion's recreation loans are secured by boats?",
+    "expected_source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+    "expected_page": 7,
+    "difficulty": "hard",
+    "why_hard": "specific figure among many similar percentages",
+    "answer": "19% (RVs are 58%)."
+  },
+  {
+    "question": "Which businesses did Downer exit to focus on Urban Services?",
+    "expected_source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md",
+    "expected_page": null,
+    "difficulty": "hard",
+    "why_hard": "paraphrase; several reports discuss divestments",
+    "answer": "Mining and Hospitality."
+  },
+  {
+    "question": "wat is the prepaymnt penalty on personl loan?",
+    "expected_source": "docx/personal_loan_policy.docx",
+    "expected_page": null,
+    "difficulty": "realistic",
+    "answer": "3% of the amount prepaid, allowed only after 12 EMIs.",
+    "why_hard": "Typos in 3 words. BM25 can't match misspelled words; dense has to cope on its own."
+  },
+  {
+    "question": "NPA days",
+    "expected_source": "docx/personal_loan_policy.docx",
+    "expected_page": null,
+    "difficulty": "realistic",
+    "answer": "More than 90 days overdue means NPA.",
+    "why_hard": "Two-word keyword query. Dense gets almost no meaning from it."
+  },
+  {
+    "question": "loan ke liye minimum salary kitni chahiye?",
+    "expected_source": "docx/personal_loan_policy.docx",
+    "expected_page": null,
+    "difficulty": "realistic",
+    "answer": "Rs 25,000 net monthly in metro cities, Rs 18,000 elsewhere.",
+    "why_hard": "Hinglish. The document says 'net monthly income', not 'salary'."
+  },
+  {
+    "question": "late EMI pe kitna charge lagta hai?",
+    "expected_source": "docx/personal_loan_policy.docx",
+    "expected_page": null,
+    "difficulty": "realistic",
+    "answer": "2% per month on the overdue EMI.",
+    "why_hard": "Hinglish, mixed with the keyword 'EMI'."
+  },
+  {
+    "question": "How old do I have to be to borrow money?",
+    "expected_source": "docx/personal_loan_policy.docx",
+    "expected_page": null,
+    "difficulty": "realistic",
+    "answer": "Between 21 and 60 years.",
+    "why_hard": "Zero shared words: the document says 'applicant age', not 'how old' or 'borrow'."
+  },
+  {
+    "question": "Can a freelancer with 2 years of business history get a personal loan?",
+    "expected_source": "docx/personal_loan_policy.docx",
+    "expected_page": null,
+    "difficulty": "realistic",
+    "answer": "No. Self-employed applicants need 3 years of business history.",
+    "why_hard": "Paraphrase ('freelancer' vs 'self-employed') plus a reasoning step."
+  },
+  {
+    "question": "Cheryl Gonzles Kenya",
+    "expected_source": "csv/customers-1000.csv",
+    "expected_page": null,
+    "difficulty": "realistic",
+    "answer": "Cheryl Gonzales, company Walton-Drake, city Pittmanmouth.",
+    "why_hard": "Misspelled surname in a keyword-only query. Exact-match BM25 misses 'Gonzles'."
+  },
+  {
+    "question": "Which Downer business was sold off in FY21?",
+    "expected_source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md",
+    "expected_page": null,
+    "difficulty": "realistic",
+    "answer": "Laundries.",
+    "why_hard": "The text says 'disposal' and 'divestments', not 'sold off'."
+  }
 ]
