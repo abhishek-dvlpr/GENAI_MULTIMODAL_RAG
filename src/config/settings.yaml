@@ -24,6 +24,8 @@ paths:
   index: vectorstore/index.faiss
   index_meta: vectorstore/index_meta.json
   metadata: data/metadata.csv
+  image_index: vectorstore/image_index.faiss
+  image_meta: vectorstore/image_meta.jsonl
 
 
 reranker:
@@ -36,3 +38,21 @@ near_dup_threshold: 0.95
 context:
   max_tokens: 2500
   min_rerank_score: -5
+
+images:
+  dir: data/images              # PNG / JPG / scanned PDFs go here
+  pages_dir: data/images/_pages # rendered PDF pages are saved here
+  pdf_dpi: 200                  # render scanned PDF pages at this DPI for OCR
+
+clip:
+  model_name: openai/clip-vit-base-patch32
+  batch_size: 16
+
+blip:
+  model_name: Salesforce/blip-image-captioning-base
+  max_new_tokens: 30
+
+ocr:
+  lang: eng
+  psm: [3, 11]                  # tried in turn, best kept: 3 = full page, 11 = scattered text
+  min_conf: 60                  # drop OCR words below this confidence (0-100)
