@@ -1,0 +1,27 @@
+[
+  {"id": "t2i-1", "mode": "text_to_image", "query": "loan approval flowchart",
+   "expected": ["images/loan_approval_flowchart.png"], "why": "Plain visual description; CLIP's home ground"},
+  {"id": "t2i-2", "mode": "text_to_image", "query": "a bar chart",
+   "expected": ["images/interest_rate_by_score_chart.png"], "why": "Chart type only, no words from the chart"},
+  {"id": "t2i-3", "mode": "text_to_image", "query": "a filled application form",
+   "expected": ["images/loan_application_form_01.png", "images/loan_application_form_02_scanned.jpg"], "why": "Two correct answers; either counts"},
+  {"id": "t2i-4", "mode": "text_to_image", "query": "gold loan notice",
+   "expected": ["images/gold_loan_notice_scanned.pdf"], "why": "Hard: the topic is only in the printed words, which CLIP barely reads"},
+
+  {"id": "i2i-1", "mode": "image_to_image", "query": "data/image_queries/form_photo.jpg",
+   "expected": ["images/loan_application_form_01.png"], "why": "Cropped, rotated, darker, blurred copy of form 01; form 02 looks almost the same"},
+  {"id": "i2i-2", "mode": "image_to_image", "query": "data/image_queries/flowchart_crop.png",
+   "expected": ["images/loan_approval_flowchart.png"], "why": "Cropped and resized copy"},
+
+  {"id": "i2t-1", "mode": "image_to_text", "query": "data/image_queries/form_photo.jpg",
+   "expected": ["images/loan_application_form_01.png"], "why": "OCR of the photo should find form 01's text chunk"},
+  {"id": "i2t-2", "mode": "image_to_text", "query": "data/image_queries/gold_notice_crop.png",
+   "expected": ["images/gold_loan_notice_scanned.pdf"], "why": "Top third of a scanned page"},
+  {"id": "i2t-3", "mode": "image_to_text", "query": "data/image_queries/rate_chart_crop.png",
+   "expected": ["images/interest_rate_by_score_chart.png", "docx/personal_loan_policy.docx"], "why": "The related explanation for the chart is the policy's rate table"},
+
+  {"id": "txt-1", "mode": "text", "query": "What is the valuation fee for a gold loan?",
+   "expected": ["images/gold_loan_notice_scanned.pdf"], "why": "Answer exists only inside a scanned PDF (no text layer)"},
+  {"id": "txt-2", "mode": "text", "query": "What loan amount did Priya Nair request?",
+   "expected": ["images/loan_application_form_02_scanned.jpg"], "why": "Answer exists only in a noisy scanned form"}
+]
