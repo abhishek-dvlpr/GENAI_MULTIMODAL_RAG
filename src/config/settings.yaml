@@ -56,3 +56,20 @@ ocr:
   lang: eng
   psm: [3, 11]                  # tried in turn, best kept: 3 = full page, 11 = scattered text
   min_conf: 60                  # drop OCR words below this confidence (0-100)
+
+
+# ---------- Day 4: SQL question answering ----------
+sql:
+  db_path: data/sql/Chinook_Sqlite.sqlite
+  dialect: sqlite
+  exclude_tables: [Employee]      # personal data: never shown to the LLM, never queryable
+  sample_values: 3                # example values per low-cardinality text column
+  max_distinct_for_samples: 50    # only show samples for columns with few distinct values
+  max_retries: 3                  # generate + up to 2 fixes
+  row_limit: 100                  # LIMIT added to queries without one
+  timeout_s: 10                   # abort queries that run longer
+  summary_rows: 30                # rows sent to the LLM for the summary
+  column_notes:                   # hand-written hints for tricky columns
+    Invoice.Total: "whole invoice total; do not SUM it after joining InvoiceLine"
+    InvoiceLine.UnitPrice: "price of one item; sales = UnitPrice * Quantity"
+    Invoice.InvoiceDate: "text like '2009-01-01 00:00:00'; year = strftime('%Y', InvoiceDate)"
