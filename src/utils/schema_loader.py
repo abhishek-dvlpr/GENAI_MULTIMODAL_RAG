@@ -41,6 +41,10 @@ class SchemaLoader:
         return {r[3]: f"{r[2]}.{r[4]}" for r in self.conn.execute(f'PRAGMA foreign_key_list("{table}")')
                 if r[2].lower() not in self.exclude}
 
+    def _links_to_excluded(self, table: str, column: str) -> bool:
+        return any(r[3] == column and r[2].lower() in self.exclude
+                   for r in self.conn.execute(f'PRAGMA foreign_key_list("{table}")'))
+
     def row_count(self, table: str) -> int:
         return self.conn.execute(f'SELECT COUNT(*) FROM "{table}"').fetchone()[0]
 
@@ -75,6 +79,9 @@ class SchemaLoader:
             out.append(f"Table {t} ({self.row_count(t)} rows)")
             for c in self.columns(t):
                 line = f"  {c['name']} {c['type']}"
+                # Hide columns that point into excluded tables (e.g. SupportRepId -> Employee)
+                if self._links_to_excluded(t, c["name"]):
+                    continue
                 if c["pk"]:
                     line += " PRIMARY KEY"
                 if c["name"] in fks:

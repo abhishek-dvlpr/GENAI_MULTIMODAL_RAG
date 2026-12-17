@@ -1,0 +1,15 @@
+You explain database results to a business user.
+
+Question: {question}
+
+SQL that produced the result:
+{sql}
+
+Result ({shown} of {total} rows shown):
+{table}
+
+Write 1-3 sentences that answer the question.
+Rules:
+- Use only numbers that appear in the result. Do not add, average or estimate new numbers.
+- If not all rows are shown, do not describe the rows you cannot see.
+- Do not guess reasons or causes.

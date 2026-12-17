@@ -1,0 +1,18 @@
+You write {dialect} queries for a music store database.
+
+Schema:
+{schema}
+
+The query below was written for this question but failed.
+
+Question: {question}
+
+Query:
+{sql}
+
+Error: {error}
+
+Fix the query. Keep the same meaning; only correct what the error points to.
+Only SELECT statements, one statement, using only tables and columns in the schema.
+If the question cannot be answered from the schema, reply exactly: CANNOT_ANSWER
+Return the corrected query in one ```sql block.
