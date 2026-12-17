@@ -57,23 +57,63 @@ class ImageSearch:
         return self._search_vec(self.clip.embed_images([image_path]), k, exclude_path=image_path)
 
     # ---------- mode 3: image -> text ----------
+
+    # Performs image-to-text retrieval using OCR and image captioning.
+    # Extracts textual and visual information from the uploaded image,
+    # constructs a search query, and retrieves relevant text chunks from
+    # the text index. Excludes self-matching results and retrieves similar
+    # images to provide additional context for multimodal answer generation.
+
     def image_to_text(self, image_path: str, k: int = 5) -> dict:
-        # Read the uploaded image (OCR + caption), then search the text index with that text
+
+        # Import OCR and image captioning components
         from pipelines.image_ingest import Captioner, ocr_image
+
+        # Lazily initialize the BLIP captioning model on first use
         if self._captioner is None:
-            self._captioner = Captioner(self.cfg)                  # BLIP, loaded on first use
+            self._captioner = Captioner(self.cfg)
 
+        # Load the uploaded image
         img = Image.open(image_path)
-        ocr = ocr_image(img, self.cfg)
-        caption = self._captioner.caption(img)
-        # Enough OCR text -> search with it (exact words); otherwise fall back to the caption
-        query = " ".join(ocr["text"].split()[:60]) if ocr["n_words"] >= 5 else caption
 
+        # Extract textual content from the image using OCR
+        ocr = ocr_image(img, self.cfg)
+
+        # Generate a natural language description of the image
+        caption = self._captioner.caption(img)
+
+        # Construct the search query:
+        # - Use the first 60 OCR words if at least 5 words are detected
+        # - Otherwise, fall back to the generated image caption
+        query = (
+            " ".join(ocr["text"].split()[:60])
+            if ocr["n_words"] >= 5
+            else caption
+        )
+
+        # Retrieve additional text candidates to compensate for filtering
         hits = self.text_retriever().search(query, top_k=k + 2)
+
+        # Resolve the uploaded image path for accurate path comparison
         own = Path(image_path).resolve()
-        hits = [h for h in hits if not h.get("image_path") or Path(h["image_path"]).resolve() != own][:k]
-        return {"query_used": query, "caption": caption, "ocr_words": ocr["n_words"],
-                "text_hits": hits, "similar_images": self.image_to_image(image_path, k=3)}
+
+        # Exclude results associated with the uploaded image itself
+        # and retain only the top-k relevant text chunks
+        hits = [
+            h for h in hits
+            if not h.get("image_path")
+            or Path(h["image_path"]).resolve() != own
+        ][:k]
+
+        # Return extracted image information, relevant text chunks,
+        # and the top 3 visually similar images
+        return {
+            "query_used": query,       # Query used for text retrieval
+            "caption": caption,        # Generated image description
+            "ocr_words": ocr["n_words"],  # Number of OCR-extracted words
+            "text_hits": hits,         # Retrieved relevant text chunks
+            "similar_images": self.image_to_image(image_path, k=3)
+        }
 
 
 def _print_images(results: list):

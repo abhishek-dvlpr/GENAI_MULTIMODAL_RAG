@@ -8,7 +8,8 @@
 
 
 provider: ollama
-model_name: qwen2.5-coder:14b      # was llama3.1:8b
+# model_name: qwen2.5-coder:14b      # was llama3.1:8b
+model_name: llama3.1:8b            # ollama: phi3 / llama3.1 ; anthropic: provider docs se current id
 base_url: http://192.168.1.9:11434
 temperature: 0                      # was 0.1: same SQL for the same question
 max_tokens: 800

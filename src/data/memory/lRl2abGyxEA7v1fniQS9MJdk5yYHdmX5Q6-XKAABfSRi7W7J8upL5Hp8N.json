@@ -1,0 +1,18 @@
+[
+  {
+    "role": "user",
+    "text": "[image] What does this image show? Explain it."
+  },
+  {
+    "role": "assistant",
+    "text": "This image shows a dog wearing a pink collar and a yellow collar [1]."
+  },
+  {
+    "role": "user",
+    "text": "[image] What does this image show? Explain it."
+  },
+  {
+    "role": "assistant",
+    "text": "The image shows a white screen with black and white text. The text reads \"Demo Finance Ltd - Branch Notice 2024 Gold loan scheme for small businesses Loan to value: up to 75 percent of gold value Interest rate: 11.0 percent per year Maximum tenure: 24 months Valuation fee: Rs 500 per application\" [1]."
+  }
+]

@@ -73,3 +73,20 @@ sql:
     Invoice.Total: "whole invoice total; do not SUM it after joining InvoiceLine"
     InvoiceLine.UnitPrice: "price of one item; sales = UnitPrice * Quantity"
     Invoice.InvoiceDate: "text like '2009-01-01 00:00:00'; year = strftime('%Y', InvoiceDate)"
+
+
+# ---------- Day 5: capstone app ----------
+app:
+  memory_dir: data/memory         # one JSON file per conversation
+  memory_messages: 5              # "memory for last 5 messages"
+  chat_log: CHAT-LOGS.json        # every request, with trace and feedback
+  upload_dir: data/uploads        # uploaded images (deleted after use)
+  keep_uploads: false
+  max_upload_mb: 10
+  refine_rounds: 2                # check -> revise, at most twice
+  rerank_low: -8.0                # reranker score that maps to context match 0
+  rerank_high: 0.0                # ... and to 1 (from your Day 2 observations)
+  confidence:
+    high: 0.75
+    low: 0.5
+    weights: {context: 0.4, faithfulness: 0.4, rules: 0.2}

@@ -1,0 +1,402 @@
+{
+  "summary": {
+    "before": {
+      "hallucinating": 0,
+      "total": 5,
+      "rate": 0.0,
+      "refused": 2
+    },
+    "after": {
+      "hallucinating": 1,
+      "total": 5,
+      "rate": 0.2,
+      "refused": 0
+    },
+    "questions": "6-10"
+  },
+  "before": [
+    {
+      "id": 6,
+      "question": "What were Medallion Financial's total assets at the end of 2022?",
+      "answer": "Medallion Financial's total assets at the end of 2022 were $2,259,879 thousand. [1]",
+      "refused": false,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 0.8,
+        "band": "high"
+      },
+      "judge_details": [
+        {
+          "sentence": "Medallion Financial's total assets at the end of 2022 were $2,259,879 thousand. [1]",
+          "judge_said": true,
+          "quote": "Total assets $ 2,259,879 $ 1,873,057",
+          "quote_found": true
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "question": "What share of Medallion's interest income came from recreation lending in 2022?",
+      "answer": "I could not find this in the documents.",
+      "refused": true,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": null,
+        "band": "refused"
+      }
+    },
+    {
+      "id": 8,
+      "question": "How much did Medallion originate in strategic partnership loans in 2022?",
+      "answer": "I could not find this in the documents.",
+      "refused": true,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": null,
+        "band": "refused"
+      }
+    },
+    {
+      "id": 9,
+      "question": "Which company does Andrew Goodman work for?",
+      "answer": "Andrew Goodman works for Stewart-Flynn [1].",
+      "refused": false,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 0.8,
+        "band": "high"
+      },
+      "judge_details": [
+        {
+          "sentence": "Andrew Goodman works for Stewart-Flynn [1].",
+          "judge_said": true,
+          "quote": "First Name: Andrew, Last Name: Goodman, Company: Stewart-Flynn",
+          "quote_found": true
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "question": "In which country is the customer Devin Jefferson?",
+      "answer": "The customer Devin Jefferson is from Argentina [1].",
+      "refused": false,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 0.8,
+        "band": "high"
+      },
+      "judge_details": [
+        {
+          "sentence": "The customer Devin Jefferson is from Argentina [1].",
+          "judge_said": true,
+          "quote": "Index: 889, Customer Id: fcb32CfCCaE054C, First Name: Devin, Last Name: Jefferson, Company: Moyer-Martinez, City: Dickersonville, Country: Argentina, Phone 1: 538-646-3674x42522, Phone 2: (276)008-2768x98103, Email: tdaniels@cordova-baird.net, Subscription Date: 2020-08-19, Website: http://www.oconnell-burgess.com/",
+          "quote_found": true
+        }
+      ]
+    }
+  ],
+  "after": [
+    {
+      "id": 6,
+      "question": "What were Medallion Financial's total assets at the end of 2022?",
+      "answer": "Medallion Financial's total assets were $2.3 billion as of December 31, 2022 [1].",
+      "sources": [
+        {
+          "n": 1,
+          "chunk_id": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf::p6::c0",
+          "source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+          "page": 6,
+          "rerank_score": 6.5733,
+          "cited": true
+        },
+        {
+          "n": 2,
+          "chunk_id": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf::p71::c0",
+          "source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+          "page": 71,
+          "rerank_score": 5.2416,
+          "cited": false
+        },
+        {
+          "n": 3,
+          "chunk_id": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf::p74::c0",
+          "source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+          "page": 74,
+          "rerank_score": 4.8976,
+          "cited": false
+        },
+        {
+          "n": 4,
+          "chunk_id": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf::p100::c0",
+          "source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+          "page": 100,
+          "rerank_score": 4.5737,
+          "cited": false
+        },
+        {
+          "n": 5,
+          "chunk_id": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf::p70::c0",
+          "source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+          "page": 70,
+          "rerank_score": 4.381,
+          "cited": false
+        }
+      ],
+      "refused": false,
+      "context_match": 1.0,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 1.0,
+        "band": "high"
+      },
+      "judge_details": [
+        {
+          "sentence": "Medallion Financial's total assets were $2.3 billion as of December 31, 2022 [1].",
+          "judge_said": true,
+          "quote": "Our total assets were $2.3 billion as of December 31, 2022 and $1.9 billion as of December 31, 2021.",
+          "quote_found": true
+        }
+      ],
+      "rounds": 0
+    },
+    {
+      "id": 7,
+      "question": "What share of Medallion's interest income came from recreation lending in 2022?",
+      "answer": "71% of Medallion's interest income came from recreation lending in 2022. [5]",
+      "sources": [
+        {
+          "n": 1,
+          "chunk_id": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf::p49::c0",
+          "source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+          "page": 49,
+          "rerank_score": 6.1687,
+          "cited": false
+        },
+        {
+          "n": 2,
+          "chunk_id": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf::p93::c0",
+          "source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+          "page": 93,
+          "rerank_score": 5.8187,
+          "cited": false
+        },
+        {
+          "n": 3,
+          "chunk_id": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf::p84::c1",
+          "source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+          "page": 84,
+          "rerank_score": 5.4525,
+          "cited": false
+        },
+        {
+          "n": 4,
+          "chunk_id": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf::p85::c1",
+          "source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+          "page": 85,
+          "rerank_score": 5.0652,
+          "cited": false
+        },
+        {
+          "n": 5,
+          "chunk_id": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf::p44::c0",
+          "source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+          "page": 44,
+          "rerank_score": 5.0132,
+          "cited": true
+        }
+      ],
+      "refused": false,
+      "context_match": 1.0,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 1.0,
+        "band": "high"
+      },
+      "judge_details": [
+        {
+          "sentence": "71% of Medallion's interest income came from recreation lending in 2022. [5]",
+          "judge_said": true,
+          "quote": "Recreation lending is a high-growth business focused on originating prime and non-prime recreation loans which is a significant source of income for us, accounting for 71%, 74%, and 76% of our interest income for the years ended December 31, 2022, 2021, and 2020.",
+          "quote_found": true
+        }
+      ],
+      "rounds": 0
+    },
+    {
+      "id": 8,
+      "question": "How much did Medallion originate in strategic partnership loans in 2022?",
+      "answer": "Medallion originated $49,526 in strategic partnership loans in 2022. [3]",
+      "sources": [
+        {
+          "n": 1,
+          "chunk_id": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf::p82::c1",
+          "source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+          "page": 82,
+          "rerank_score": 7.0683,
+          "cited": false
+        },
+        {
+          "n": 2,
+          "chunk_id": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf::p41::c1",
+          "source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+          "page": 41,
+          "rerank_score": 6.9814,
+          "cited": false
+        },
+        {
+          "n": 3,
+          "chunk_id": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf::p41::c0",
+          "source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+          "page": 41,
+          "rerank_score": 6.2501,
+          "cited": true
+        },
+        {
+          "n": 4,
+          "chunk_id": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf::p6::c0",
+          "source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+          "page": 6,
+          "rerank_score": 5.7751,
+          "cited": false
+        },
+        {
+          "n": 5,
+          "chunk_id": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf::p85::c0",
+          "source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+          "page": 85,
+          "rerank_score": 5.6635,
+          "cited": false
+        }
+      ],
+      "refused": false,
+      "context_match": 1.0,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 1.0,
+        "band": "high"
+      },
+      "judge_details": [
+        {
+          "sentence": "Medallion originated $49,526 in strategic partnership loans in 2022. [3]",
+          "judge_said": true,
+          "quote": "Strategic partnership 572 * 90 *",
+          "quote_found": true
+        }
+      ],
+      "rounds": 0
+    },
+    {
+      "id": 9,
+      "question": "Which company does Andrew Goodman work for?",
+      "answer": "Andrew Goodman works for Stewart-Flynn [1].",
+      "sources": [
+        {
+          "n": 1,
+          "chunk_id": "csv/customers-1000.csv::r0::c0",
+          "source": "csv/customers-1000.csv",
+          "page": null,
+          "rerank_score": 2.1906,
+          "cited": true
+        },
+        {
+          "n": 2,
+          "chunk_id": "csv/customers-1000.csv::r18::c1",
+          "source": "csv/customers-1000.csv",
+          "page": null,
+          "rerank_score": -2.7786,
+          "cited": false
+        }
+      ],
+      "refused": false,
+      "context_match": 1.0,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 1.0,
+        "band": "high"
+      },
+      "judge_details": [
+        {
+          "sentence": "Andrew Goodman works for Stewart-Flynn [1].",
+          "judge_said": true,
+          "quote": "First Name: Andrew, Last Name: Goodman, Company: Stewart-Flynn",
+          "quote_found": true
+        }
+      ],
+      "rounds": 0
+    },
+    {
+      "id": 10,
+      "question": "In which country is the customer Devin Jefferson?",
+      "answer": "Devin Jefferson is from Argentina [1].",
+      "sources": [
+        {
+          "n": 1,
+          "chunk_id": "csv/customers-1000.csv::r44::c2",
+          "source": "csv/customers-1000.csv",
+          "page": null,
+          "rerank_score": 4.7964,
+          "cited": true
+        },
+        {
+          "n": 2,
+          "chunk_id": "csv/organizations-1000.csv::r31::c0",
+          "source": "csv/organizations-1000.csv",
+          "page": null,
+          "rerank_score": -4.0829,
+          "cited": false
+        },
+        {
+          "n": 3,
+          "chunk_id": "csv/customers-1000.csv::r21::c3",
+          "source": "csv/customers-1000.csv",
+          "page": null,
+          "rerank_score": -4.7867,
+          "cited": false
+        }
+      ],
+      "refused": false,
+      "context_match": 1.0,
+      "faithfulness": 0.0,
+      "unsupported": [
+        "Devin Jefferson is from Argentina [1]."
+      ],
+      "rule_problems": [],
+      "confidence": {
+        "value": 0.6,
+        "band": "medium"
+      },
+      "judge_details": [
+        {
+          "sentence": "Devin Jefferson is from Argentina [1].",
+          "judge_said": true,
+          "quote": "Index: 889, Customer Id: fcb32CfCCaE054C, First Name: Devin, Last Name: Jefferson, Country: Argentina",
+          "quote_found": false
+        }
+      ],
+      "rounds": 1
+    }
+  ]
+}

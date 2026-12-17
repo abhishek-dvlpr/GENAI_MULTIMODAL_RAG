@@ -1,0 +1,528 @@
+[
+  {
+    "trace_id": "856290ec9c18",
+    "time": "2026-12-17T12:29:12",
+    "endpoint": "/ask-sql",
+    "session_id": "test1",
+    "question": "What were the total sales in 2013?",
+    "timings_ms": {
+      "rewrite": 0,
+      "sql_pipeline": 25411
+    },
+    "rewritten": "What were the total sales in 2013?",
+    "answer": "The total sales in 2013, as calculated from the provided SQL query, amounted to $450.58.",
+    "status": "ok",
+    "sql": "SELECT SUM(il.UnitPrice * il.Quantity) AS total_sales FROM Invoice AS i JOIN InvoiceLine AS il ON il.InvoiceId = i.InvoiceId WHERE STRFTIME('%Y', i.InvoiceDate) = '2013' LIMIT 100",
+    "columns": [
+      "total_sales"
+    ],
+    "rows": [
+      [
+        450.58
+      ]
+    ],
+    "truncated": false,
+    "attempts": [
+      {
+        "sql": "SELECT SUM(il.UnitPrice * il.Quantity) AS total_sales FROM Invoice AS i JOIN InvoiceLine AS il ON il.InvoiceId = i.InvoiceId WHERE STRFTIME('%Y', i.InvoiceDate) = '2013' LIMIT 100",
+        "error": null
+      }
+    ],
+    "scores": {
+      "context_match": 1.0,
+      "faithfulness": 0.5,
+      "rule_problems": [
+        "currency symbol added that is not in the sources"
+      ],
+      "confidence": {
+        "value": 0.6,
+        "band": "medium"
+      }
+    },
+    "confidence": {
+      "value": 0.6,
+      "band": "medium"
+    }
+  },
+  {
+    "trace_id": "2030e413b6bb",
+    "time": "2026-12-17T13:17:47",
+    "endpoint": "/ask-sql",
+    "session_id": "test1",
+    "question": "And in 2012?",
+    "timings_ms": {
+      "rewrite": 7733,
+      "sql_pipeline": 20070
+    },
+    "rewritten": "What were the total sales in 2012?",
+    "answer": "The total sales in 2012, based on the provided data, amounted to $477.53.",
+    "status": "ok",
+    "sql": "SELECT SUM(il.UnitPrice * il.Quantity) AS total_sales FROM InvoiceLine AS il JOIN Invoice AS i ON i.InvoiceId = il.InvoiceId WHERE STRFTIME('%Y', i.InvoiceDate) = '2012' LIMIT 100",
+    "columns": [
+      "total_sales"
+    ],
+    "rows": [
+      [
+        477.53
+      ]
+    ],
+    "truncated": false,
+    "attempts": [
+      {
+        "sql": "SELECT SUM(il.UnitPrice * il.Quantity) AS total_sales FROM InvoiceLine AS il JOIN Invoice AS i ON i.InvoiceId = il.InvoiceId WHERE STRFTIME('%Y', i.InvoiceDate) = '2012' LIMIT 100",
+        "error": null
+      }
+    ],
+    "scores": {
+      "context_match": 1.0,
+      "faithfulness": 0.5,
+      "rule_problems": [
+        "currency symbol added that is not in the sources"
+      ],
+      "confidence": {
+        "value": 0.6,
+        "band": "medium"
+      }
+    },
+    "confidence": {
+      "value": 0.6,
+      "band": "medium"
+    }
+  },
+  {
+    "trace_id": "fa7b4cb10019",
+    "time": "2026-12-17T13:20:46",
+    "endpoint": "/ask-image",
+    "session_id": "lRl2abGyxEA7v1fniQS9MJdk5yYHdmX5Q6-XKAABfSRi7W7J8upL5Hp8N",
+    "question": "What does this image show? Explain it.",
+    "timings_ms": {
+      "rewrite": 0,
+      "image_search": 4443,
+      "context": 0,
+      "generate": 2932,
+      "check_refine": 5504
+    },
+    "rewritten": "What does this image show? Explain it.",
+    "answer": "This image shows a dog wearing a pink collar and a yellow collar [1].",
+    "caption": "a dog with a pink collar and a yellow collar",
+    "ocr_words": 1,
+    "sources": [
+      {
+        "n": 1,
+        "chunk_id": "upload::fa7b4cb10019",
+        "source": "uploaded image",
+        "page": null,
+        "company": null,
+        "rerank_score": null
+      }
+    ],
+    "similar_images": [
+      {
+        "score": 0.4041,
+        "source": "images/gold_loan_notice_scanned.pdf",
+        "page": 1,
+        "path": "data/images/_pages/gold_loan_notice_scanned_p1.png",
+        "caption": "a white phone with the text ' do fine '"
+      },
+      {
+        "score": 0.375,
+        "source": "images/loan_application_form_01.png",
+        "page": null,
+        "path": "data/images/loan_application_form_01.png",
+        "caption": "a form of a loan form for a loan form"
+      },
+      {
+        "score": 0.352,
+        "source": "images/gold_loan_notice_scanned.pdf",
+        "page": 2,
+        "path": "data/images/_pages/gold_loan_notice_scanned_p2.png",
+        "caption": "the text on the phone reads, ' do fine '"
+      }
+    ],
+    "scores": {
+      "refused": false,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 0.8,
+        "band": "high"
+      }
+    },
+    "confidence": {
+      "value": 0.8,
+      "band": "high"
+    },
+    "refinement_rounds": 0
+  },
+  {
+    "trace_id": "ecb461374c3a",
+    "time": "2026-12-17T13:22:24",
+    "endpoint": "/ask-image",
+    "session_id": "lRl2abGyxEA7v1fniQS9MJdk5yYHdmX5Q6-XKAABfSRi7W7J8upL5Hp8N",
+    "question": "What does this image show? Explain it.",
+    "timings_ms": {
+      "rewrite": 2093,
+      "image_search": 2371,
+      "context": 3,
+      "generate": 19748,
+      "check_refine": 26282
+    },
+    "rewritten": "What does the image show? Explain it.",
+    "answer": "The image shows a white screen with black and white text. The text reads \"Demo Finance Ltd - Branch Notice 2024 Gold loan scheme for small businesses Loan to value: up to 75 percent of gold value Interest rate: 11.0 percent per year Maximum tenure: 24 months Valuation fee: Rs 500 per application\" [1].",
+    "caption": "a white screen with a black and white text",
+    "ocr_words": 39,
+    "sources": [
+      {
+        "n": 1,
+        "chunk_id": "upload::ecb461374c3a",
+        "source": "uploaded image",
+        "page": null,
+        "company": null,
+        "rerank_score": null
+      },
+      {
+        "n": 2,
+        "chunk_id": "img::images/gold_loan_notice_scanned.pdf::p1::c0",
+        "source": "images/gold_loan_notice_scanned.pdf",
+        "page": 1,
+        "company": "Demo Finance Ltd",
+        "rerank_score": 8.6974
+      },
+      {
+        "n": 3,
+        "chunk_id": "docx/personal_loan_policy.docx::r0::c0",
+        "source": "docx/personal_loan_policy.docx",
+        "page": null,
+        "company": "Demo Finance Ltd",
+        "rerank_score": 2.85
+      },
+      {
+        "n": 4,
+        "chunk_id": "img::images/gold_loan_notice_scanned.pdf::p2::c0",
+        "source": "images/gold_loan_notice_scanned.pdf",
+        "page": 2,
+        "company": "Demo Finance Ltd",
+        "rerank_score": 2.5519
+      },
+      {
+        "n": 5,
+        "chunk_id": "img::images/loan_application_form_02_scanned.jpg::c0",
+        "source": "images/loan_application_form_02_scanned.jpg",
+        "page": null,
+        "company": "Demo Finance Ltd",
+        "rerank_score": -0.7256
+      },
+      {
+        "n": 6,
+        "chunk_id": "img::images/loan_application_form_01.png::c0",
+        "source": "images/loan_application_form_01.png",
+        "page": null,
+        "company": "Demo Finance Ltd",
+        "rerank_score": -1.1976
+      }
+    ],
+    "similar_images": [
+      {
+        "score": 0.5615,
+        "source": "images/loan_application_form_01.png",
+        "page": null,
+        "path": "data/images/loan_application_form_01.png",
+        "caption": "a form of a loan form for a loan form"
+      },
+      {
+        "score": 0.5021,
+        "source": "images/interest_rate_by_score_chart.png",
+        "page": null,
+        "path": "data/images/interest_rate_by_score_chart.png",
+        "caption": "a bar graph showing the percentage of interest in the internet"
+      },
+      {
+        "score": 0.4877,
+        "source": "images/loan_approval_flowchart.png",
+        "page": null,
+        "path": "data/images/loan_approval_flowchart.png",
+        "caption": "a flow diagram showing the flow of a loan flow"
+      }
+    ],
+    "scores": {
+      "refused": false,
+      "context_match": 1.0,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 1.0,
+        "band": "high"
+      }
+    },
+    "confidence": {
+      "value": 1.0,
+      "band": "high"
+    },
+    "refinement_rounds": 0
+  },
+  {
+    "trace_id": "36844bad1727",
+    "time": "2026-12-17T13:37:57",
+    "endpoint": "/ask-sql",
+    "session_id": "test1",
+    "question": "And in 2010?",
+    "timings_ms": {
+      "rewrite": 8707,
+      "sql_pipeline": 21598
+    },
+    "rewritten": "What were the total sales in 2010?",
+    "answer": "The total sales in 2010, based on the provided data, amounted to $481.45.",
+    "status": "ok",
+    "sql": "SELECT SUM(il.UnitPrice * il.Quantity) AS total_sales FROM InvoiceLine AS il JOIN Invoice AS i ON i.InvoiceId = il.InvoiceId WHERE STRFTIME('%Y', i.InvoiceDate) = '2010' LIMIT 100",
+    "columns": [
+      "total_sales"
+    ],
+    "rows": [
+      [
+        481.45
+      ]
+    ],
+    "truncated": false,
+    "attempts": [
+      {
+        "sql": "SELECT SUM(il.UnitPrice * il.Quantity) AS total_sales FROM InvoiceLine AS il JOIN Invoice AS i ON i.InvoiceId = il.InvoiceId WHERE STRFTIME('%Y', i.InvoiceDate) = '2010' LIMIT 100",
+        "error": null
+      }
+    ],
+    "scores": {
+      "context_match": 1.0,
+      "faithfulness": 0.5,
+      "rule_problems": [
+        "currency symbol added that is not in the sources"
+      ],
+      "confidence": {
+        "value": 0.6,
+        "band": "medium"
+      }
+    },
+    "confidence": {
+      "value": 0.6,
+      "band": "medium"
+    }
+  },
+  {
+    "trace_id": "97b466ddf402",
+    "time": "2026-12-17T13:49:07",
+    "endpoint": "/ask",
+    "session_id": "EgneOSbHcP4abyIdzyOGF-7ljpB2Y",
+    "question": "what does abhishek work?",
+    "timings_ms": {
+      "rewrite": 0,
+      "retrieve": 2,
+      "context": 0
+    },
+    "rewritten": "what does abhishek work?",
+    "answer": "I could not find this in the documents.",
+    "sources": [],
+    "scores": {
+      "refused": true,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": null,
+        "band": "refused"
+      }
+    },
+    "confidence": {
+      "value": null,
+      "band": "refused"
+    },
+    "refinement_rounds": 0
+  },
+  {
+    "trace_id": "1734d28036d0",
+    "time": "2026-12-17T13:49:14",
+    "endpoint": "/ask",
+    "session_id": "EgneOSbHcP4abyIdzyOGF-7ljpB2Y",
+    "question": "what does abhishek work?",
+    "timings_ms": {
+      "rewrite": 5564,
+      "retrieve": 2,
+      "context": 0
+    },
+    "rewritten": "What does Abhishek work on?",
+    "answer": "I could not find this in the documents.",
+    "sources": [],
+    "scores": {
+      "refused": true,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": null,
+        "band": "refused"
+      }
+    },
+    "confidence": {
+      "value": null,
+      "band": "refused"
+    },
+    "refinement_rounds": 0
+  },
+  {
+    "trace_id": "098372c7cefb",
+    "time": "2026-12-17T15:05:29",
+    "endpoint": "/ask-sql",
+    "session_id": "8fcfe94f4c1e",
+    "question": "What were the total sales in 2013?",
+    "timings_ms": {
+      "rewrite": 0,
+      "sql_pipeline": 80406
+    },
+    "rewritten": "What were the total sales in 2013?",
+    "answer": "The total sales in 2013, as calculated from the provided SQL query, amounted to $450.58.",
+    "status": "ok",
+    "sql": "SELECT SUM(il.UnitPrice * il.Quantity) AS total_sales FROM Invoice AS i JOIN InvoiceLine AS il ON il.InvoiceId = i.InvoiceId WHERE STRFTIME('%Y', i.InvoiceDate) = '2013' LIMIT 100",
+    "columns": [
+      "total_sales"
+    ],
+    "rows": [
+      [
+        450.58
+      ]
+    ],
+    "truncated": false,
+    "attempts": [
+      {
+        "sql": "SELECT SUM(il.UnitPrice * il.Quantity) AS total_sales FROM Invoice AS i JOIN InvoiceLine AS il ON il.InvoiceId = i.InvoiceId WHERE STRFTIME('%Y', i.InvoiceDate) = '2013' LIMIT 100",
+        "error": null
+      }
+    ],
+    "scores": {
+      "context_match": 1.0,
+      "faithfulness": 0.5,
+      "rule_problems": [
+        "currency symbol added that is not in the sources"
+      ],
+      "confidence": {
+        "value": 0.6,
+        "band": "medium"
+      }
+    },
+    "confidence": {
+      "value": 0.6,
+      "band": "medium"
+    },
+    "feedback": {
+      "rating": "up",
+      "comment": "",
+      "time": "2026-12-17T15:07:13"
+    }
+  },
+  {
+    "trace_id": "91b8466d1ab0",
+    "time": "2026-12-17T15:08:33",
+    "endpoint": "/ask-sql",
+    "session_id": "8fcfe94f4c1e",
+    "question": "what are sales in 2009",
+    "timings_ms": {
+      "rewrite": 19170,
+      "sql_pipeline": 99770
+    },
+    "rewritten": "What were the sales in 2009?",
+    "answer": "The sales in 2009, as calculated from the provided SQL query, amounted to $449.46. This figure represents the sum of the unit price multiplied by the quantity for all invoice lines in the year 2009, based on the data available in the Invoice and InvoiceLine tables.",
+    "status": "ok",
+    "sql": "SELECT SUM(il.UnitPrice * il.Quantity) AS sales FROM InvoiceLine AS il JOIN Invoice AS i ON i.InvoiceId = il.InvoiceId WHERE STRFTIME('%Y', i.InvoiceDate) = '2009' LIMIT 100",
+    "columns": [
+      "sales"
+    ],
+    "rows": [
+      [
+        449.46
+      ]
+    ],
+    "truncated": false,
+    "attempts": [
+      {
+        "sql": "SELECT SUM(il.UnitPrice * il.Quantity) AS sales FROM InvoiceLine AS il JOIN Invoice AS i ON i.InvoiceId = il.InvoiceId WHERE STRFTIME('%Y', i.InvoiceDate) = '2009' LIMIT 100",
+        "error": null
+      }
+    ],
+    "scores": {
+      "context_match": 1.0,
+      "faithfulness": 0.5,
+      "rule_problems": [
+        "currency symbol added that is not in the sources"
+      ],
+      "confidence": {
+        "value": 0.6,
+        "band": "medium"
+      }
+    },
+    "confidence": {
+      "value": 0.6,
+      "band": "medium"
+    }
+  },
+  {
+    "trace_id": "784ba1b8c303",
+    "time": "2026-12-17T15:24:57",
+    "endpoint": "/ask",
+    "session_id": "8fcfe94f4c1e",
+    "question": "In which country is the customer Devin Jefferson?",
+    "timings_ms": {
+      "rewrite": 8882,
+      "retrieve": 1046,
+      "context": 3,
+      "generate": 4987,
+      "check_refine": 70468
+    },
+    "rewritten": "In which country is the customer Devin Jefferson?",
+    "answer": "Devin Jefferson is from Argentina [1].",
+    "sources": [
+      {
+        "n": 1,
+        "chunk_id": "csv/customers-1000.csv::r44::c2",
+        "source": "csv/customers-1000.csv",
+        "page": null,
+        "company": null,
+        "rerank_score": 4.7964
+      },
+      {
+        "n": 2,
+        "chunk_id": "csv/organizations-1000.csv::r31::c0",
+        "source": "csv/organizations-1000.csv",
+        "page": null,
+        "company": null,
+        "rerank_score": -4.0829
+      },
+      {
+        "n": 3,
+        "chunk_id": "csv/customers-1000.csv::r21::c3",
+        "source": "csv/customers-1000.csv",
+        "page": null,
+        "company": null,
+        "rerank_score": -4.7867
+      }
+    ],
+    "scores": {
+      "refused": false,
+      "context_match": 1.0,
+      "faithfulness": 0.0,
+      "unsupported": [
+        "Devin Jefferson is from Argentina [1]."
+      ],
+      "rule_problems": [],
+      "confidence": {
+        "value": 0.6,
+        "band": "medium"
+      }
+    },
+    "confidence": {
+      "value": 0.6,
+      "band": "medium"
+    },
+    "refinement_rounds": 1
+  }
+]

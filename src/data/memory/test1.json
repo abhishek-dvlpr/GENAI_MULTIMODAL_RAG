@@ -1,0 +1,22 @@
+[
+  {
+    "role": "assistant",
+    "text": "The total sales in 2013, as calculated from the provided SQL query, amounted to $450.58."
+  },
+  {
+    "role": "user",
+    "text": "And in 2012?"
+  },
+  {
+    "role": "assistant",
+    "text": "The total sales in 2012, based on the provided data, amounted to $477.53."
+  },
+  {
+    "role": "user",
+    "text": "And in 2010?"
+  },
+  {
+    "role": "assistant",
+    "text": "The total sales in 2010, based on the provided data, amounted to $481.45."
+  }
+]

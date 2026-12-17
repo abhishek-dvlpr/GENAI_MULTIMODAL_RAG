@@ -1,0 +1,405 @@
+{
+  "summary": {
+    "before": {
+      "hallucinating": 1,
+      "total": 5,
+      "rate": 0.2,
+      "refused": 1
+    },
+    "after": {
+      "hallucinating": 0,
+      "total": 5,
+      "rate": 0.0,
+      "refused": 0
+    },
+    "reduction": 1.0,
+    "questions": "1-5"
+  },
+  "before": [
+    {
+      "id": 1,
+      "question": "What happens to a personal loan application if the credit score is below 650?",
+      "answer": "If the credit score is below 650, the application is sent to manual review by a senior credit officer. Applications with any loan written off in the last 24 months are rejected. [2]",
+      "refused": false,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 0.8,
+        "band": "high"
+      },
+      "judge_details": [
+        {
+          "sentence": "If the credit score is below 650, the application is sent to manual review by a senior credit officer.",
+          "judge_said": true,
+          "quote": "If the credit score is below 650, the application is sent to manual review by a senior credit officer.",
+          "quote_found": true
+        },
+        {
+          "sentence": "Applications with any loan written off in the last 24 months are rejected. [2]",
+          "judge_said": true,
+          "quote": "Applications with any loan written off in the last 24 months are rejected.",
+          "quote_found": true
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "question": "Who has to approve a personal loan above 15 lakh rupees?",
+      "answer": "A personal loan above Rs 15,00,000 needs approval from the Chief Risk Officer [6].",
+      "refused": false,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [
+        "citation [6] does not exist (only 5 sources)"
+      ],
+      "confidence": {
+        "value": 0.6,
+        "band": "medium"
+      },
+      "judge_details": [
+        {
+          "sentence": "A personal loan above Rs 15,00,000 needs approval from the Chief Risk Officer [6].",
+          "judge_said": true,
+          "quote": "Loans above Rs 15,00,000 need approval from the Chief Risk Officer.",
+          "quote_found": true
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "question": "What was Downer's total revenue for the year ended 30 June 2022?",
+      "answer": "Downer's total revenue for the year ended 30 June 2022 was \\$12.0 billion, down 2.0% [1].",
+      "refused": false,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 0.8,
+        "band": "high"
+      },
+      "judge_details": [
+        {
+          "sentence": "Downer's total revenue for the year ended 30 June 2022 was \\$12.0 billion, down 2.0% [1].",
+          "judge_said": true,
+          "quote": "Total revenue1 of $12.0 billion, down 2.0%",
+          "quote_found": true
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "question": "Who is the Managing Director and CEO of Downer, and since when?",
+      "answer": "I could not find this in the documents.",
+      "refused": true,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": null,
+        "band": "refused"
+      }
+    },
+    {
+      "id": 5,
+      "question": "Why did Downer's net assets fall in FY2022?",
+      "answer": "Downer's net assets fell in FY2022 due to the impact of Mining divestments, which reduced net assets by \\$236.5 million [1].",
+      "refused": false,
+      "context_match": 0.5,
+      "faithfulness": null,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 0.667,
+        "band": "medium"
+      },
+      "judge_details": [],
+      "judge_error": "judge reply was not valid JSON",
+      "judge_raw": "```json\n{\n  \"results\": [\n    {\n      \"n\": 1,\n      \"supported\": true,\n      \"quote\": \"The Mining divestment program reduced net assets of the Group by \\$236.5 million as described in Note F6 to the Financial Report.\"\n    }\n  ]\n}\n```"
+    }
+  ],
+  "after": [
+    {
+      "id": 1,
+      "question": "What happens to a personal loan application if the credit score is below 650?",
+      "answer": "If the credit score is below 650, the application is sent to manual review by a senior credit officer. Applications with any loan written off in the last 24 months are rejected. [2]",
+      "sources": [
+        {
+          "n": 1,
+          "chunk_id": "img::images/loan_approval_flowchart.png::c0",
+          "source": "images/loan_approval_flowchart.png",
+          "page": null,
+          "rerank_score": 1.9276,
+          "cited": false
+        },
+        {
+          "n": 2,
+          "chunk_id": "docx/personal_loan_policy.docx::r0::c0",
+          "source": "docx/personal_loan_policy.docx",
+          "page": null,
+          "rerank_score": 0.2869,
+          "cited": true
+        },
+        {
+          "n": 3,
+          "chunk_id": "docx/personal_loan_policy.docx::r0::c1",
+          "source": "docx/personal_loan_policy.docx",
+          "page": null,
+          "rerank_score": -1.6205,
+          "cited": false
+        }
+      ],
+      "refused": false,
+      "context_match": 1.0,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 1.0,
+        "band": "high"
+      },
+      "judge_details": [
+        {
+          "sentence": "If the credit score is below 650, the application is sent to manual review by a senior credit officer.",
+          "judge_said": true,
+          "quote": "If the credit score is below 650, the application is sent to manual review by a senior credit officer.",
+          "quote_found": true
+        },
+        {
+          "sentence": "Applications with any loan written off in the last 24 months are rejected. [2]",
+          "judge_said": true,
+          "quote": "Applications with any loan written off in the last 24 months are rejected.",
+          "quote_found": true
+        }
+      ],
+      "rounds": 0
+    },
+    {
+      "id": 2,
+      "question": "Who has to approve a personal loan above 15 lakh rupees?",
+      "answer": "A personal loan above Rs 15,00,000 needs approval from the Chief Risk Officer [1].",
+      "sources": [
+        {
+          "n": 1,
+          "chunk_id": "docx/personal_loan_policy.docx::r0::c0",
+          "source": "docx/personal_loan_policy.docx",
+          "page": null,
+          "rerank_score": -1.1616,
+          "cited": true
+        }
+      ],
+      "refused": false,
+      "context_match": 0.855,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 0.942,
+        "band": "high"
+      },
+      "judge_details": [
+        {
+          "sentence": "A personal loan above Rs 15,00,000 needs approval from the Chief Risk Officer [1].",
+          "judge_said": true,
+          "quote": "Loans above Rs 15,00,000 need approval from the Chief Risk Officer.",
+          "quote_found": true
+        }
+      ],
+      "rounds": 1
+    },
+    {
+      "id": 3,
+      "question": "What was Downer's total revenue for the year ended 30 June 2022?",
+      "answer": "Downer's total revenue for the year ended 30 June 2022 was \\$12.0 billion, down 2.0% from the previous year. [1]",
+      "sources": [
+        {
+          "n": 1,
+          "chunk_id": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md::r0::c13",
+          "source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md",
+          "page": null,
+          "rerank_score": 7.511,
+          "cited": true
+        },
+        {
+          "n": 2,
+          "chunk_id": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md::r0::c23",
+          "source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md",
+          "page": null,
+          "rerank_score": 5.9971,
+          "cited": false
+        },
+        {
+          "n": 3,
+          "chunk_id": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md::r0::c329",
+          "source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md",
+          "page": null,
+          "rerank_score": 5.7364,
+          "cited": false
+        },
+        {
+          "n": 4,
+          "chunk_id": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md::r0::c12",
+          "source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md",
+          "page": null,
+          "rerank_score": 4.585,
+          "cited": false
+        },
+        {
+          "n": 5,
+          "chunk_id": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md::r0::c29",
+          "source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md",
+          "page": null,
+          "rerank_score": 4.4353,
+          "cited": false
+        }
+      ],
+      "refused": false,
+      "context_match": 1.0,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 1.0,
+        "band": "high"
+      },
+      "judge_details": [
+        {
+          "sentence": "Downer's total revenue for the year ended 30 June 2022 was \\$12.0 billion, down 2.0% from the previous year. [1]",
+          "judge_said": true,
+          "quote": "Total revenue1 of $12.0 billion, down 2.0%",
+          "quote_found": true
+        }
+      ],
+      "rounds": 0
+    },
+    {
+      "id": 4,
+      "question": "Who is the Managing Director and CEO of Downer, and since when?",
+      "answer": "The Managing Director and CEO of Downer is G A Fenn, and he has held this position since the organisational restructure implemented effective 1 July 2021. [2]",
+      "sources": [
+        {
+          "n": 1,
+          "chunk_id": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md::r0::c4",
+          "source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md",
+          "page": null,
+          "rerank_score": 2.8549,
+          "cited": false
+        },
+        {
+          "n": 2,
+          "chunk_id": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md::r0::c71",
+          "source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md",
+          "page": null,
+          "rerank_score": 2.3639,
+          "cited": true
+        },
+        {
+          "n": 3,
+          "chunk_id": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md::r0::c439",
+          "source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md",
+          "page": null,
+          "rerank_score": 2.0879,
+          "cited": false
+        },
+        {
+          "n": 4,
+          "chunk_id": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md::r0::c403",
+          "source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md",
+          "page": null,
+          "rerank_score": 1.6585,
+          "cited": false
+        },
+        {
+          "n": 5,
+          "chunk_id": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md::r0::c433",
+          "source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md",
+          "page": null,
+          "rerank_score": 0.7298,
+          "cited": false
+        }
+      ],
+      "refused": false,
+      "context_match": 1.0,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 1.0,
+        "band": "high"
+      },
+      "judge_details": [
+        {
+          "sentence": "The Managing Director and CEO of Downer is G A Fenn, and he has held this position since the organisational restructure implemented effective 1 July 2021. [2]",
+          "judge_said": true,
+          "quote": "G A Fenn | Managing Director and Chief Executive Officer",
+          "quote_found": true
+        }
+      ],
+      "rounds": 0
+    },
+    {
+      "id": 5,
+      "question": "Why did Downer's net assets fall in FY2022?",
+      "answer": "Downer's net assets fell in FY2022 by \\$123.4 million or 4.2%, primarily due to the impact of Mining divestments, which have now been concluded. [3]",
+      "sources": [
+        {
+          "n": 1,
+          "chunk_id": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md::r0::c400",
+          "source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md",
+          "page": null,
+          "rerank_score": 3.3894,
+          "cited": false
+        },
+        {
+          "n": 2,
+          "chunk_id": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md::r0::c393",
+          "source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md",
+          "page": null,
+          "rerank_score": 2.9718,
+          "cited": false
+        },
+        {
+          "n": 3,
+          "chunk_id": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md::r0::c23",
+          "source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md",
+          "page": null,
+          "rerank_score": 1.3007,
+          "cited": true
+        },
+        {
+          "n": 4,
+          "chunk_id": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md::r0::c49",
+          "source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md",
+          "page": null,
+          "rerank_score": 0.682,
+          "cited": false
+        },
+        {
+          "n": 5,
+          "chunk_id": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md::r0::c13",
+          "source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md",
+          "page": null,
+          "rerank_score": 0.5934,
+          "cited": false
+        }
+      ],
+      "refused": false,
+      "context_match": 1.0,
+      "faithfulness": null,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 1.0,
+        "band": "medium"
+      },
+      "judge_details": [],
+      "judge_error": "judge reply was not valid JSON",
+      "judge_raw": "```json\n{\n  \"results\": [\n    {\n      \"n\": 1,\n      \"supported\": true,\n      \"quote\": \"Since 30 June 2021, the net assets of the Group decreased by \\$123.4 million or, 4.2%, to \\$2.8 billion driven by the impact of Mining divestments (now concluded) as shown below:\"\n    }\n  ]\n}\n```",
+      "rounds": 0
+    }
+  ]
+}

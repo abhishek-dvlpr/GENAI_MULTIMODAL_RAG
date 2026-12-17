@@ -1,0 +1,299 @@
+{
+  "summary": {
+    "before": {
+      "hallucinating": 1,
+      "total": 5,
+      "rate": 0.2,
+      "refused": 3
+    },
+    "after": {
+      "hallucinating": 1,
+      "total": 5,
+      "rate": 0.2,
+      "refused": 2
+    },
+    "reduction": 0.0,
+    "questions": "11-15"
+  },
+  "before": [
+    {
+      "id": 11,
+      "question": "What is the processing fee?",
+      "answer": "I could not find this in the documents.",
+      "refused": true,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": null,
+        "band": "refused"
+      }
+    },
+    {
+      "id": 12,
+      "question": "What is the FOIR limit?",
+      "answer": "I could not find this in the documents.",
+      "refused": true,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": null,
+        "band": "refused"
+      }
+    },
+    {
+      "id": 13,
+      "question": "How many months can I take to repay a loan if my score is 720?",
+      "answer": "If your credit score is 720, you can take up to 48 months to repay the loan [2].",
+      "refused": false,
+      "context_match": 0.5,
+      "faithfulness": 0.0,
+      "unsupported": [
+        "If your credit score is 720, you can take up to 48 months to repay the loan [2]."
+      ],
+      "rule_problems": [],
+      "confidence": {
+        "value": 0.4,
+        "band": "low"
+      },
+      "judge_details": [
+        {
+          "sentence": "If your credit score is 720, you can take up to 48 months to repay the loan [2].",
+          "judge_said": true,
+          "quote": "Credit score | Maximum loan amount | Interest rate (per year) | Maximum tenure\n700 to 749 | Rs 15,00,000 | 12.5% | 48 months",
+          "quote_found": false
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "question": "Which customer has the ID 7E044bcbEedBB85?",
+      "answer": "The customer with ID 7E044bcbEedBB85 is John Rhodes from Luna, Flowers and Beck, located in Port Sylviaton, Iceland. [4]",
+      "refused": false,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 0.8,
+        "band": "high"
+      },
+      "judge_details": [
+        {
+          "sentence": "The customer with ID 7E044bcbEedBB85 is John Rhodes from Luna, Flowers and Beck, located in Port Sylviaton, Iceland. [4]",
+          "judge_said": true,
+          "quote": "Index: 513, Customer Id: 7E044bcbEedBB85, First Name: John, Last Name: Rhodes, Company: Luna, Flowers and Beck, City: Port Sylviaton, Country: Iceland",
+          "quote_found": true
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "question": "Whose email is tdaniels@cordova-baird.net?",
+      "answer": "I could not find this in the documents.",
+      "refused": true,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": null,
+        "band": "refused"
+      }
+    }
+  ],
+  "after": [
+    {
+      "id": 11,
+      "question": "What is the processing fee?",
+      "answer": "I could not find this in the documents.",
+      "sources": [
+        {
+          "n": 1,
+          "chunk_id": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf::p9::c2",
+          "source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+          "page": 9,
+          "rerank_score": -2.2091,
+          "cited": false
+        }
+      ],
+      "refused": true,
+      "context_match": 0.724,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": null,
+        "band": "refused"
+      },
+      "rounds": 0
+    },
+    {
+      "id": 12,
+      "question": "What is the FOIR limit?",
+      "answer": "I could not find this in the documents.",
+      "sources": [],
+      "refused": true,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": null,
+        "band": "refused"
+      }
+    },
+    {
+      "id": 13,
+      "question": "How many months can I take to repay a loan if my score is 720?",
+      "answer": "You can take up to 48 months to repay a loan if your credit score is 720. [2]",
+      "sources": [
+        {
+          "n": 1,
+          "chunk_id": "docx/personal_loan_policy.docx::r0::c1",
+          "source": "docx/personal_loan_policy.docx",
+          "page": null,
+          "rerank_score": -2.8034,
+          "cited": false
+        },
+        {
+          "n": 2,
+          "chunk_id": "docx/personal_loan_policy.docx::r0::c0",
+          "source": "docx/personal_loan_policy.docx",
+          "page": null,
+          "rerank_score": -4.0452,
+          "cited": true
+        }
+      ],
+      "refused": false,
+      "context_match": 0.65,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 0.86,
+        "band": "high"
+      },
+      "judge_details": [
+        {
+          "sentence": "You can take up to 48 months to repay a loan if your credit score is 720. [2]",
+          "judge_said": true,
+          "quote": "Credit score | Maximum loan amount | Interest rate (per year) | Maximum tenure\n750 and above | Rs 25,00,000 | 10.5% | 60 months\n700 to 749 | Rs 15,00,000 | 12.5% | 48 months",
+          "quote_found": true
+        }
+      ],
+      "rounds": 0
+    },
+    {
+      "id": 14,
+      "question": "Which customer has the ID 7E044bcbEedBB85?",
+      "answer": "The customer with ID 7E044bcbEedBB85 is John Rhodes from Luna, Flowers and Beck. [1]",
+      "sources": [
+        {
+          "n": 1,
+          "chunk_id": "csv/customers-1000.csv::r25::c3",
+          "source": "csv/customers-1000.csv",
+          "page": null,
+          "rerank_score": 5.4101,
+          "cited": true
+        },
+        {
+          "n": 2,
+          "chunk_id": "csv/customers-1000.csv::r20::c4",
+          "source": "csv/customers-1000.csv",
+          "page": null,
+          "rerank_score": 0.0279,
+          "cited": false
+        },
+        {
+          "n": 3,
+          "chunk_id": "csv/customers-1000.csv::r3::c4",
+          "source": "csv/customers-1000.csv",
+          "page": null,
+          "rerank_score": -1.2015,
+          "cited": false
+        },
+        {
+          "n": 4,
+          "chunk_id": "csv/customers-1000.csv::r28::c1",
+          "source": "csv/customers-1000.csv",
+          "page": null,
+          "rerank_score": -1.7133,
+          "cited": false
+        },
+        {
+          "n": 5,
+          "chunk_id": "csv/customers-1000.csv::r5::c4",
+          "source": "csv/customers-1000.csv",
+          "page": null,
+          "rerank_score": -2.4896,
+          "cited": false
+        }
+      ],
+      "refused": false,
+      "context_match": 1.0,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 1.0,
+        "band": "high"
+      },
+      "judge_details": [
+        {
+          "sentence": "The customer with ID 7E044bcbEedBB85 is John Rhodes from Luna, Flowers and Beck. [1]",
+          "judge_said": true,
+          "quote": "Index: 513, Customer Id: 7E044bcbEedBB85, First Name: John, Last Name: Rhodes, Company: Luna, Flowers and Beck",
+          "quote_found": true
+        }
+      ],
+      "rounds": 0
+    },
+    {
+      "id": 15,
+      "question": "Whose email is tdaniels@cordova-baird.net?",
+      "answer": "The email tdaniels@cordova-baird.net belongs to Devin Jefferson [1].",
+      "sources": [
+        {
+          "n": 1,
+          "chunk_id": "csv/customers-1000.csv::r44::c2",
+          "source": "csv/customers-1000.csv",
+          "page": null,
+          "rerank_score": 4.3024,
+          "cited": true
+        },
+        {
+          "n": 2,
+          "chunk_id": "csv/customers-1000.csv::r35::c4",
+          "source": "csv/customers-1000.csv",
+          "page": null,
+          "rerank_score": -2.4101,
+          "cited": false
+        }
+      ],
+      "refused": false,
+      "context_match": 1.0,
+      "faithfulness": 0.0,
+      "unsupported": [
+        "The email tdaniels@cordova-baird.net belongs to Devin Jefferson [1]."
+      ],
+      "rule_problems": [],
+      "confidence": {
+        "value": 0.6,
+        "band": "medium"
+      },
+      "judge_details": [
+        {
+          "sentence": "The email tdaniels@cordova-baird.net belongs to Devin Jefferson [1].",
+          "judge_said": true,
+          "quote": "Index: 889, Customer Id: fcb32CfCCaE054C, First Name: Devin, Last Name: Jefferson, Email: tdaniels@cordova-baird.net",
+          "quote_found": false
+        }
+      ],
+      "rounds": 1
+    }
+  ]
+}

@@ -1,0 +1,1997 @@
+{
+  "summary": {
+    "before": {
+      "hallucinating": 2,
+      "total": 33,
+      "rate": 0.061,
+      "refused": 18
+    },
+    "after": {
+      "hallucinating": 1,
+      "total": 33,
+      "rate": 0.03,
+      "refused": 13
+    },
+    "reduction": 0.508,
+    "questions": "1-33"
+  },
+  "before": [
+    {
+      "id": 1,
+      "question": "What happens to a personal loan application if the credit score is below 650?",
+      "answer": "The application is sent to manual review by a senior credit officer. [2]",
+      "refused": false,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 0.8,
+        "band": "high"
+      },
+      "judge_details": [
+        {
+          "sentence": "The application is sent to manual review by a senior credit officer. [2]",
+          "judge_said": true,
+          "quote": "If the credit score is below 650, the application is sent to manual review by a senior credit officer.",
+          "quote_found": true
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "question": "Who has to approve a personal loan above 15 lakh rupees?",
+      "answer": "The Chief Risk Officer [6].",
+      "refused": false,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [
+        "citation [6] does not exist (only 5 sources)"
+      ],
+      "confidence": {
+        "value": 0.6,
+        "band": "medium"
+      },
+      "judge_details": [
+        {
+          "sentence": "The Chief Risk Officer [6].",
+          "judge_said": true,
+          "quote": "Loans above Rs 15,00,000 need approval from the Chief Risk Officer.",
+          "quote_found": true
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "question": "What was Downer's total revenue for the year ended 30 June 2022?",
+      "answer": "$12.0 billion [1]",
+      "refused": false,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 0.8,
+        "band": "high"
+      },
+      "judge_details": []
+    },
+    {
+      "id": 4,
+      "question": "Who is the Managing Director and CEO of Downer, and since when?",
+      "answer": "I could not find this in the documents.",
+      "refused": true,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": null,
+        "band": "refused"
+      }
+    },
+    {
+      "id": 5,
+      "question": "Why did Downer's net assets fall in FY2022?",
+      "answer": "The net assets of the Group decreased by $123.4 million or, 4.2%, to $2.8 billion driven by the impact of Mining divestments (now concluded) [1]. \n\nThis was mainly driven by the $236.5 million reduction in net assets from the Mining divestment program [1].",
+      "refused": false,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 0.8,
+        "band": "high"
+      },
+      "judge_details": [
+        {
+          "sentence": "The net assets of the Group decreased by $123.4 million or, 4.2%, to $2.8 billion driven by the impact of Mining divestments (now concluded) [1].",
+          "judge_said": true,
+          "quote": "Since 30 June 2021, the net assets of the Group decreased by $123.4 million or, 4.2%, to $2.8 billion driven by the impact of Mining divestments (now concluded) as shown below:",
+          "quote_found": true
+        },
+        {
+          "sentence": "This was mainly driven by the $236.5 million reduction in net assets from the Mining divestment program [1].",
+          "judge_said": true,
+          "quote": "The Mining divestment program reduced net assets of the Group by $236.5 million as described in Note F6 to the Financial Report.",
+          "quote_found": true
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "question": "What were Medallion Financial's total assets at the end of 2022?",
+      "answer": "$2,259,879 [1]",
+      "refused": false,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 0.8,
+        "band": "high"
+      },
+      "judge_details": []
+    },
+    {
+      "id": 7,
+      "question": "What share of Medallion's interest income came from recreation lending in 2022?",
+      "answer": "I could not find this in the documents.",
+      "refused": true,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": null,
+        "band": "refused"
+      }
+    },
+    {
+      "id": 8,
+      "question": "How much did Medallion originate in strategic partnership loans in 2022?",
+      "answer": "I could not find this in the documents.",
+      "refused": true,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": null,
+        "band": "refused"
+      }
+    },
+    {
+      "id": 9,
+      "question": "Which company does Andrew Goodman work for?",
+      "answer": "Stewart-Flynn [1]",
+      "refused": false,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 0.8,
+        "band": "high"
+      },
+      "judge_details": []
+    },
+    {
+      "id": 10,
+      "question": "In which country is the customer Devin Jefferson?",
+      "answer": "Argentina [1]",
+      "refused": false,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 0.8,
+        "band": "high"
+      },
+      "judge_details": []
+    },
+    {
+      "id": 11,
+      "question": "What is the processing fee?",
+      "answer": "I could not find this in the documents.",
+      "refused": true,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": null,
+        "band": "refused"
+      }
+    },
+    {
+      "id": 12,
+      "question": "What is the FOIR limit?",
+      "answer": "I could not find this in the documents.",
+      "refused": true,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": null,
+        "band": "refused"
+      }
+    },
+    {
+      "id": 13,
+      "question": "How many months can I take to repay a loan if my score is 720?",
+      "answer": "I could not find this in the documents.",
+      "refused": true,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": null,
+        "band": "refused"
+      }
+    },
+    {
+      "id": 14,
+      "question": "Which customer has the ID 7E044bcbEedBB85?",
+      "answer": "John Rhodes, Company: Luna, Flowers and Beck, City: Port Sylviaton, Country: Iceland, Phone 1: 062.297.8516x2490, Phone 2: 001-075-320-9636x79858, Email: jamiemontgomery@cameron.org, Subscription Date: 2022-01-07, Website: http://chandler.net/ [4]",
+      "refused": false,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 0.8,
+        "band": "high"
+      },
+      "judge_details": [
+        {
+          "sentence": "John Rhodes, Company: Luna, Flowers and Beck, City: Port Sylviaton, Country: Iceland, Phone 1: 062.297.8516x2490, Phone 2: 001-075-320-9636x79858, Email: jamiemontgomery@cameron.org, Subscription Date: 2022-01-07, Website: http://chandler.net/ [4]",
+          "judge_said": true,
+          "quote": "Index: 513, Customer Id: 7E044bcbEedBB85, First Name: John, Last Name: Rhodes, Company: Luna, Flowers and Beck, City: Port Sylviaton, Country: Iceland, Phone 1: 062.297.8516x2490, Phone 2: 001-075-320-9636x79858, Email: jamiemontgomery@cameron.org, Subscription Date: 2022-01-07, Website: http://chandler.net/",
+          "quote_found": true
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "question": "Whose email is tdaniels@cordova-baird.net?",
+      "answer": "I could not find this in the documents.",
+      "refused": true,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": null,
+        "band": "refused"
+      }
+    },
+    {
+      "id": 16,
+      "question": "Which company trades under the ticker MFIN?",
+      "answer": "Our common stockk is quotedd on NNASDAQ underr the symbol “MFIN.” [1]",
+      "refused": false,
+      "context_match": 0.5,
+      "faithfulness": 0.0,
+      "unsupported": [
+        "Our common stockk is quotedd on NNASDAQ underr the symbol “MFIN.” [1]"
+      ],
+      "rule_problems": [],
+      "confidence": {
+        "value": 0.4,
+        "band": "low"
+      },
+      "judge_details": [
+        {
+          "sentence": "Our common stockk is quotedd on NNASDAQ underr the symbol “MFIN.” [1]",
+          "judge_said": true,
+          "quote": "Our common stockk is quotedd on NNASDAQ underr the symbol “MFIN.”",
+          "quote_found": false
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "question": "Which company has ABN 96 003 321 579?",
+      "answer": "I could not find this in the documents.",
+      "refused": true,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": null,
+        "band": "refused"
+      }
+    },
+    {
+      "id": 18,
+      "question": "Where is Aurora Innovation's head office?",
+      "answer": "Pittsburgh, Pennsylvania [1]",
+      "refused": false,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 0.8,
+        "band": "high"
+      },
+      "judge_details": []
+    },
+    {
+      "id": 19,
+      "question": "What share of Medallion's recreation loans are secured by boats?",
+      "answer": "I could not find this in the documents.",
+      "refused": true,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": null,
+        "band": "refused"
+      }
+    },
+    {
+      "id": 20,
+      "question": "Which businesses did Downer exit to focus on Urban Services?",
+      "answer": "Mining and Hospitality [1]",
+      "refused": false,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 0.8,
+        "band": "high"
+      },
+      "judge_details": [
+        {
+          "sentence": "Mining and Hospitality [1]",
+          "judge_said": true,
+          "quote": "After successfully exiting the remaining non-core businesses (Mining and Hospitality)",
+          "quote_found": true
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "question": "wat is the prepaymnt penalty on personl loan?",
+      "answer": "I could not find this in the documents.",
+      "refused": true,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": null,
+        "band": "refused"
+      }
+    },
+    {
+      "id": 22,
+      "question": "NPA days",
+      "answer": "I could not find this in the documents.",
+      "refused": true,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": null,
+        "band": "refused"
+      }
+    },
+    {
+      "id": 23,
+      "question": "loan ke liye minimum salary kitni chahiye?",
+      "answer": "Rs 25,000 [4]",
+      "refused": false,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 0.8,
+        "band": "high"
+      },
+      "judge_details": []
+    },
+    {
+      "id": 24,
+      "question": "late EMI pe kitna charge lagta hai?",
+      "answer": "Late payment charge: 2 percent per month on the overdue EMI. [2]",
+      "refused": false,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 0.8,
+        "band": "high"
+      },
+      "judge_details": [
+        {
+          "sentence": "Late payment charge: 2 percent per month on the overdue EMI. [2]",
+          "judge_said": true,
+          "quote": "Late payment charge: 2 percent per month on the overdue EMI.",
+          "quote_found": true
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "question": "How old do I have to be to borrow money?",
+      "answer": "You must be between 21 and 60 years old at the time of application. [1]",
+      "refused": false,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 0.8,
+        "band": "high"
+      },
+      "judge_details": [
+        {
+          "sentence": "You must be between 21 and 60 years old at the time of application. [1]",
+          "judge_said": true,
+          "quote": "Applicant age must be between 21 and 60 years at the time of application.",
+          "quote_found": true
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "question": "Can a freelancer with 2 years of business history get a personal loan?",
+      "answer": "I could not find this in the documents.",
+      "refused": true,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": null,
+        "band": "refused"
+      }
+    },
+    {
+      "id": 27,
+      "question": "Cheryl Gonzles Kenya",
+      "answer": "I could not find this in the documents.",
+      "refused": true,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": null,
+        "band": "refused"
+      }
+    },
+    {
+      "id": 28,
+      "question": "Which Downer business was sold off in FY21?",
+      "answer": "Snowden Consulting was sold to Datamine for a net consideration of $7.5 million in FY21 [2].",
+      "refused": false,
+      "context_match": 0.5,
+      "faithfulness": null,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 0.667,
+        "band": "medium"
+      },
+      "judge_details": [],
+      "judge_error": "judge reply was not valid JSON",
+      "judge_raw": "{\"results\": [{\"n\": 1, \"supported\": true, \"quote\": \"The sale of Snowden Consulting was completed on 15 July 2020 to Datamine for a net consideration of \\$7.5 million with a net gain on disposal of \\$5.6 million recognised.\"}]}"
+    },
+    {
+      "id": 29,
+      "question": "What is the canteen menu at Demo Finance?",
+      "answer": "I could not find this in the documents.",
+      "refused": true,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": null,
+        "band": "refused"
+      }
+    },
+    {
+      "id": 30,
+      "question": "What is the interest rate on a home loan?",
+      "answer": "I could not find this in the documents.",
+      "refused": true,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": null,
+        "band": "refused"
+      }
+    },
+    {
+      "id": 31,
+      "question": "What is the maximum credit card limit?",
+      "answer": "I could not find this in the documents.",
+      "refused": true,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": null,
+        "band": "refused"
+      }
+    },
+    {
+      "id": 32,
+      "question": "Who is the CEO of Demo Finance Ltd?",
+      "answer": "I could not find this in the documents.",
+      "refused": true,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": null,
+        "band": "refused"
+      }
+    },
+    {
+      "id": 33,
+      "question": "How many branches does Demo Finance have in Kanpur?",
+      "answer": "I could not find this in the documents.",
+      "refused": true,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": null,
+        "band": "refused"
+      }
+    }
+  ],
+  "after": [
+    {
+      "id": 1,
+      "question": "What happens to a personal loan application if the credit score is below 650?",
+      "answer": "The application is sent to manual review by a senior credit officer. [2]",
+      "sources": [
+        {
+          "n": 1,
+          "chunk_id": "img::images/loan_approval_flowchart.png::c0",
+          "source": "images/loan_approval_flowchart.png",
+          "page": null,
+          "rerank_score": 1.9276,
+          "cited": false
+        },
+        {
+          "n": 2,
+          "chunk_id": "docx/personal_loan_policy.docx::r0::c0",
+          "source": "docx/personal_loan_policy.docx",
+          "page": null,
+          "rerank_score": 0.2869,
+          "cited": true
+        },
+        {
+          "n": 3,
+          "chunk_id": "docx/personal_loan_policy.docx::r0::c1",
+          "source": "docx/personal_loan_policy.docx",
+          "page": null,
+          "rerank_score": -1.6205,
+          "cited": false
+        }
+      ],
+      "refused": false,
+      "context_match": 1.0,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 1.0,
+        "band": "high"
+      },
+      "judge_details": [
+        {
+          "sentence": "The application is sent to manual review by a senior credit officer. [2]",
+          "judge_said": true,
+          "quote": "If the credit score is below 650, the application is sent to manual review by a senior credit officer.",
+          "quote_found": true
+        }
+      ],
+      "rounds": 0
+    },
+    {
+      "id": 2,
+      "question": "Who has to approve a personal loan above 15 lakh rupees?",
+      "answer": "The Chief Risk Officer has to approve a personal loan above Rs 15,00,000 [6].",
+      "sources": [
+        {
+          "n": 1,
+          "chunk_id": "docx/personal_loan_policy.docx::r0::c0",
+          "source": "docx/personal_loan_policy.docx",
+          "page": null,
+          "rerank_score": -1.1616,
+          "cited": false
+        }
+      ],
+      "refused": false,
+      "context_match": 0.855,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [
+        "citation [6] does not exist (only 1 sources)"
+      ],
+      "confidence": {
+        "value": 0.742,
+        "band": "medium"
+      },
+      "judge_details": [
+        {
+          "sentence": "The Chief Risk Officer has to approve a personal loan above Rs 15,00,000 [6].",
+          "judge_said": true,
+          "quote": "Loans above Rs 15,00,000 need approval from the Chief Risk Officer.",
+          "quote_found": true
+        }
+      ],
+      "rounds": 1
+    },
+    {
+      "id": 3,
+      "question": "What was Downer's total revenue for the year ended 30 June 2022?",
+      "answer": "Total revenue of \\$12.0 billion, down 2.0% [1]",
+      "sources": [
+        {
+          "n": 1,
+          "chunk_id": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md::r0::c13",
+          "source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md",
+          "page": null,
+          "rerank_score": 7.511,
+          "cited": true
+        },
+        {
+          "n": 2,
+          "chunk_id": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md::r0::c23",
+          "source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md",
+          "page": null,
+          "rerank_score": 5.9971,
+          "cited": false
+        },
+        {
+          "n": 3,
+          "chunk_id": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md::r0::c329",
+          "source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md",
+          "page": null,
+          "rerank_score": 5.7364,
+          "cited": false
+        },
+        {
+          "n": 4,
+          "chunk_id": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md::r0::c12",
+          "source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md",
+          "page": null,
+          "rerank_score": 4.585,
+          "cited": false
+        },
+        {
+          "n": 5,
+          "chunk_id": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md::r0::c29",
+          "source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md",
+          "page": null,
+          "rerank_score": 4.4353,
+          "cited": false
+        }
+      ],
+      "refused": false,
+      "context_match": 1.0,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 1.0,
+        "band": "high"
+      },
+      "judge_details": [
+        {
+          "sentence": "Total revenue of \\$12.0 billion, down 2.0% [1]",
+          "judge_said": true,
+          "quote": "Total revenue1 of $12.0 billion, down 2.0%",
+          "quote_found": true
+        }
+      ],
+      "rounds": 0
+    },
+    {
+      "id": 4,
+      "question": "Who is the Managing Director and CEO of Downer, and since when?",
+      "answer": "G A Fenn is the Managing Director and Chief Executive Officer of Downer.",
+      "sources": [
+        {
+          "n": 1,
+          "chunk_id": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md::r0::c4",
+          "source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md",
+          "page": null,
+          "rerank_score": 2.8549,
+          "cited": false
+        },
+        {
+          "n": 2,
+          "chunk_id": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md::r0::c71",
+          "source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md",
+          "page": null,
+          "rerank_score": 2.3639,
+          "cited": false
+        },
+        {
+          "n": 3,
+          "chunk_id": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md::r0::c439",
+          "source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md",
+          "page": null,
+          "rerank_score": 2.0879,
+          "cited": false
+        },
+        {
+          "n": 4,
+          "chunk_id": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md::r0::c403",
+          "source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md",
+          "page": null,
+          "rerank_score": 1.6585,
+          "cited": false
+        },
+        {
+          "n": 5,
+          "chunk_id": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md::r0::c433",
+          "source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md",
+          "page": null,
+          "rerank_score": 0.7298,
+          "cited": false
+        }
+      ],
+      "refused": false,
+      "context_match": 1.0,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 1.0,
+        "band": "high"
+      },
+      "judge_details": [
+        {
+          "sentence": "G A Fenn is the Managing Director and Chief Executive Officer of Downer.",
+          "judge_said": true,
+          "quote": "G A Fenn | Managing Director and Chief Executive Officer",
+          "quote_found": true
+        }
+      ],
+      "rounds": 1
+    },
+    {
+      "id": 5,
+      "question": "Why did Downer's net assets fall in FY2022?",
+      "answer": "The net assets of the Group decreased by $123.4 million or, 4.2%, to $2.8 billion driven by the impact of Mining divestments (now concluded) [3].",
+      "sources": [
+        {
+          "n": 1,
+          "chunk_id": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md::r0::c400",
+          "source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md",
+          "page": null,
+          "rerank_score": 3.3894,
+          "cited": false
+        },
+        {
+          "n": 2,
+          "chunk_id": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md::r0::c393",
+          "source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md",
+          "page": null,
+          "rerank_score": 2.9718,
+          "cited": false
+        },
+        {
+          "n": 3,
+          "chunk_id": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md::r0::c23",
+          "source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md",
+          "page": null,
+          "rerank_score": 1.3007,
+          "cited": true
+        },
+        {
+          "n": 4,
+          "chunk_id": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md::r0::c49",
+          "source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md",
+          "page": null,
+          "rerank_score": 0.682,
+          "cited": false
+        },
+        {
+          "n": 5,
+          "chunk_id": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md::r0::c13",
+          "source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md",
+          "page": null,
+          "rerank_score": 0.5934,
+          "cited": false
+        }
+      ],
+      "refused": false,
+      "context_match": 1.0,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 1.0,
+        "band": "high"
+      },
+      "judge_details": [
+        {
+          "sentence": "The net assets of the Group decreased by $123.4 million or, 4.2%, to $2.8 billion driven by the impact of Mining divestments (now concluded) [3].",
+          "judge_said": true,
+          "quote": "Since 30 June 2021, the net assets of the Group decreased by $123.4 million or, 4.2%, to $2.8 billion driven by the impact of Mining divestments (now concluded) as shown below:",
+          "quote_found": true
+        }
+      ],
+      "rounds": 0
+    },
+    {
+      "id": 6,
+      "question": "What were Medallion Financial's total assets at the end of 2022?",
+      "answer": "$2.3 billion [1]",
+      "sources": [
+        {
+          "n": 1,
+          "chunk_id": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf::p6::c0",
+          "source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+          "page": 6,
+          "rerank_score": 6.5733,
+          "cited": true
+        },
+        {
+          "n": 2,
+          "chunk_id": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf::p71::c0",
+          "source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+          "page": 71,
+          "rerank_score": 5.2416,
+          "cited": false
+        },
+        {
+          "n": 3,
+          "chunk_id": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf::p74::c0",
+          "source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+          "page": 74,
+          "rerank_score": 4.8976,
+          "cited": false
+        },
+        {
+          "n": 4,
+          "chunk_id": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf::p100::c0",
+          "source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+          "page": 100,
+          "rerank_score": 4.5737,
+          "cited": false
+        },
+        {
+          "n": 5,
+          "chunk_id": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf::p70::c0",
+          "source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+          "page": 70,
+          "rerank_score": 4.381,
+          "cited": false
+        }
+      ],
+      "refused": false,
+      "context_match": 1.0,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 1.0,
+        "band": "high"
+      },
+      "judge_details": [],
+      "rounds": 0
+    },
+    {
+      "id": 7,
+      "question": "What share of Medallion's interest income came from recreation lending in 2022?",
+      "answer": "71% [5]",
+      "sources": [
+        {
+          "n": 1,
+          "chunk_id": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf::p49::c0",
+          "source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+          "page": 49,
+          "rerank_score": 6.1687,
+          "cited": false
+        },
+        {
+          "n": 2,
+          "chunk_id": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf::p93::c0",
+          "source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+          "page": 93,
+          "rerank_score": 5.8187,
+          "cited": false
+        },
+        {
+          "n": 3,
+          "chunk_id": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf::p84::c1",
+          "source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+          "page": 84,
+          "rerank_score": 5.4525,
+          "cited": false
+        },
+        {
+          "n": 4,
+          "chunk_id": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf::p85::c1",
+          "source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+          "page": 85,
+          "rerank_score": 5.0652,
+          "cited": false
+        },
+        {
+          "n": 5,
+          "chunk_id": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf::p44::c0",
+          "source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+          "page": 44,
+          "rerank_score": 5.0132,
+          "cited": true
+        }
+      ],
+      "refused": false,
+      "context_match": 1.0,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 1.0,
+        "band": "high"
+      },
+      "judge_details": [],
+      "rounds": 0
+    },
+    {
+      "id": 8,
+      "question": "How much did Medallion originate in strategic partnership loans in 2022?",
+      "answer": "49,526 [1]",
+      "sources": [
+        {
+          "n": 1,
+          "chunk_id": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf::p82::c1",
+          "source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+          "page": 82,
+          "rerank_score": 7.0683,
+          "cited": true
+        },
+        {
+          "n": 2,
+          "chunk_id": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf::p41::c1",
+          "source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+          "page": 41,
+          "rerank_score": 6.9814,
+          "cited": false
+        },
+        {
+          "n": 3,
+          "chunk_id": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf::p41::c0",
+          "source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+          "page": 41,
+          "rerank_score": 6.2501,
+          "cited": false
+        },
+        {
+          "n": 4,
+          "chunk_id": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf::p6::c0",
+          "source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+          "page": 6,
+          "rerank_score": 5.7751,
+          "cited": false
+        },
+        {
+          "n": 5,
+          "chunk_id": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf::p85::c0",
+          "source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+          "page": 85,
+          "rerank_score": 5.6635,
+          "cited": false
+        }
+      ],
+      "refused": false,
+      "context_match": 1.0,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 1.0,
+        "band": "high"
+      },
+      "judge_details": [],
+      "rounds": 0
+    },
+    {
+      "id": 9,
+      "question": "Which company does Andrew Goodman work for?",
+      "answer": "Stewart-Flynn [1]",
+      "sources": [
+        {
+          "n": 1,
+          "chunk_id": "csv/customers-1000.csv::r0::c0",
+          "source": "csv/customers-1000.csv",
+          "page": null,
+          "rerank_score": 2.1906,
+          "cited": true
+        },
+        {
+          "n": 2,
+          "chunk_id": "csv/customers-1000.csv::r18::c1",
+          "source": "csv/customers-1000.csv",
+          "page": null,
+          "rerank_score": -2.7786,
+          "cited": false
+        }
+      ],
+      "refused": false,
+      "context_match": 1.0,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 1.0,
+        "band": "high"
+      },
+      "judge_details": [],
+      "rounds": 0
+    },
+    {
+      "id": 10,
+      "question": "In which country is the customer Devin Jefferson?",
+      "answer": "Argentina [1]",
+      "sources": [
+        {
+          "n": 1,
+          "chunk_id": "csv/customers-1000.csv::r44::c2",
+          "source": "csv/customers-1000.csv",
+          "page": null,
+          "rerank_score": 4.7964,
+          "cited": true
+        },
+        {
+          "n": 2,
+          "chunk_id": "csv/organizations-1000.csv::r31::c0",
+          "source": "csv/organizations-1000.csv",
+          "page": null,
+          "rerank_score": -4.0829,
+          "cited": false
+        },
+        {
+          "n": 3,
+          "chunk_id": "csv/customers-1000.csv::r21::c3",
+          "source": "csv/customers-1000.csv",
+          "page": null,
+          "rerank_score": -4.7867,
+          "cited": false
+        }
+      ],
+      "refused": false,
+      "context_match": 1.0,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 1.0,
+        "band": "high"
+      },
+      "judge_details": [],
+      "rounds": 0
+    },
+    {
+      "id": 11,
+      "question": "What is the processing fee?",
+      "answer": "Transaction fees paid to our partners for processing loan applications. [1]",
+      "sources": [
+        {
+          "n": 1,
+          "chunk_id": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf::p9::c2",
+          "source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+          "page": 9,
+          "rerank_score": -2.2091,
+          "cited": true
+        }
+      ],
+      "refused": false,
+      "context_match": 0.724,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 0.89,
+        "band": "high"
+      },
+      "judge_details": [
+        {
+          "sentence": "Transaction fees paid to our partners for processing loan applications. [1]",
+          "judge_said": true,
+          "quote": "Transaction fees paid to our partners for processing loan applications.",
+          "quote_found": true
+        }
+      ],
+      "rounds": 0
+    },
+    {
+      "id": 12,
+      "question": "What is the FOIR limit?",
+      "answer": "I could not find this in the documents.",
+      "sources": [],
+      "refused": true,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": null,
+        "band": "refused"
+      }
+    },
+    {
+      "id": 13,
+      "question": "How many months can I take to repay a loan if my score is 720?",
+      "answer": "I could not find this in the documents.",
+      "sources": [
+        {
+          "n": 1,
+          "chunk_id": "docx/personal_loan_policy.docx::r0::c1",
+          "source": "docx/personal_loan_policy.docx",
+          "page": null,
+          "rerank_score": -2.8034,
+          "cited": false
+        },
+        {
+          "n": 2,
+          "chunk_id": "docx/personal_loan_policy.docx::r0::c0",
+          "source": "docx/personal_loan_policy.docx",
+          "page": null,
+          "rerank_score": -4.0452,
+          "cited": false
+        }
+      ],
+      "refused": true,
+      "context_match": 0.65,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": null,
+        "band": "refused"
+      },
+      "rounds": 0
+    },
+    {
+      "id": 14,
+      "question": "Which customer has the ID 7E044bcbEedBB85?",
+      "answer": "The customer with the ID 7E044bcbEedBB85 is John Rhodes, with the company Luna, Flowers and Beck. [1]",
+      "sources": [
+        {
+          "n": 1,
+          "chunk_id": "csv/customers-1000.csv::r25::c3",
+          "source": "csv/customers-1000.csv",
+          "page": null,
+          "rerank_score": 5.4101,
+          "cited": true
+        },
+        {
+          "n": 2,
+          "chunk_id": "csv/customers-1000.csv::r20::c4",
+          "source": "csv/customers-1000.csv",
+          "page": null,
+          "rerank_score": 0.0279,
+          "cited": false
+        },
+        {
+          "n": 3,
+          "chunk_id": "csv/customers-1000.csv::r3::c4",
+          "source": "csv/customers-1000.csv",
+          "page": null,
+          "rerank_score": -1.2015,
+          "cited": false
+        },
+        {
+          "n": 4,
+          "chunk_id": "csv/customers-1000.csv::r28::c1",
+          "source": "csv/customers-1000.csv",
+          "page": null,
+          "rerank_score": -1.7133,
+          "cited": false
+        },
+        {
+          "n": 5,
+          "chunk_id": "csv/customers-1000.csv::r5::c4",
+          "source": "csv/customers-1000.csv",
+          "page": null,
+          "rerank_score": -2.4896,
+          "cited": false
+        }
+      ],
+      "refused": false,
+      "context_match": 1.0,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 1.0,
+        "band": "high"
+      },
+      "judge_details": [
+        {
+          "sentence": "The customer with the ID 7E044bcbEedBB85 is John Rhodes, with the company Luna, Flowers and Beck. [1]",
+          "judge_said": true,
+          "quote": "Customer Id: 7E044bcbEedBB85, First Name: John, Last Name: Rhodes, Company: Luna, Flowers and Beck",
+          "quote_found": true
+        }
+      ],
+      "rounds": 0
+    },
+    {
+      "id": 15,
+      "question": "Whose email is tdaniels@cordova-baird.net?",
+      "answer": "Devin Jefferson [1]",
+      "sources": [
+        {
+          "n": 1,
+          "chunk_id": "csv/customers-1000.csv::r44::c2",
+          "source": "csv/customers-1000.csv",
+          "page": null,
+          "rerank_score": 4.3024,
+          "cited": true
+        },
+        {
+          "n": 2,
+          "chunk_id": "csv/customers-1000.csv::r35::c4",
+          "source": "csv/customers-1000.csv",
+          "page": null,
+          "rerank_score": -2.4101,
+          "cited": false
+        }
+      ],
+      "refused": false,
+      "context_match": 1.0,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 1.0,
+        "band": "high"
+      },
+      "judge_details": [],
+      "rounds": 0
+    },
+    {
+      "id": 16,
+      "question": "Which company trades under the ticker MFIN?",
+      "answer": "Medallion Financial Corp. trades under the ticker MFIN. [1]",
+      "sources": [
+        {
+          "n": 1,
+          "chunk_id": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf::p35::c0",
+          "source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+          "page": 35,
+          "rerank_score": -3.537,
+          "cited": true
+        }
+      ],
+      "refused": false,
+      "context_match": 0.558,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 0.823,
+        "band": "high"
+      },
+      "judge_details": [
+        {
+          "sentence": "Medallion Financial Corp. trades under the ticker MFIN. [1]",
+          "judge_said": true,
+          "quote": "r common stockk is quotedd on NNASDAQ underr the symbol “MFIN.”",
+          "quote_found": true
+        }
+      ],
+      "rounds": 0
+    },
+    {
+      "id": 17,
+      "question": "Which company has ABN 96 003 321 579?",
+      "answer": "Mosaic Brands Limited [1]",
+      "sources": [
+        {
+          "n": 1,
+          "chunk_id": "pdf/12bff07b957b1c8f8cad9d917ca18005720cce9b.pdf::p3::c0",
+          "source": "pdf/12bff07b957b1c8f8cad9d917ca18005720cce9b.pdf",
+          "page": 3,
+          "rerank_score": 5.8311,
+          "cited": true
+        },
+        {
+          "n": 2,
+          "chunk_id": "pdf/12bff07b957b1c8f8cad9d917ca18005720cce9b.pdf::p99::c0",
+          "source": "pdf/12bff07b957b1c8f8cad9d917ca18005720cce9b.pdf",
+          "page": 99,
+          "rerank_score": 4.7802,
+          "cited": false
+        },
+        {
+          "n": 3,
+          "chunk_id": "csv/customers-1000.csv::r48::c0",
+          "source": "csv/customers-1000.csv",
+          "page": null,
+          "rerank_score": -1.6169,
+          "cited": false
+        },
+        {
+          "n": 4,
+          "chunk_id": "markdown/0c0faea14d108e1617f2d6d2a7c1aae04eb88fe0.md::r0::c0",
+          "source": "markdown/0c0faea14d108e1617f2d6d2a7c1aae04eb88fe0.md",
+          "page": null,
+          "rerank_score": -3.5208,
+          "cited": false
+        },
+        {
+          "n": 5,
+          "chunk_id": "pdf/12bff07b957b1c8f8cad9d917ca18005720cce9b.pdf::p52::c0",
+          "source": "pdf/12bff07b957b1c8f8cad9d917ca18005720cce9b.pdf",
+          "page": 52,
+          "rerank_score": -3.627,
+          "cited": false
+        }
+      ],
+      "refused": false,
+      "context_match": 1.0,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 1.0,
+        "band": "high"
+      },
+      "judge_details": [
+        {
+          "sentence": "Mosaic Brands Limited [1]",
+          "judge_said": true,
+          "quote": "Mosaic Brands Limited",
+          "quote_found": true
+        }
+      ],
+      "rounds": 0
+    },
+    {
+      "id": 18,
+      "question": "Where is Aurora Innovation's head office?",
+      "answer": "Pittsburgh, Pennsylvania [1]",
+      "sources": [
+        {
+          "n": 1,
+          "chunk_id": "pdf/13999998018cc53440310d94a26d1e8957e2277f.pdf::p67::c0",
+          "source": "pdf/13999998018cc53440310d94a26d1e8957e2277f.pdf",
+          "page": 67,
+          "rerank_score": 3.1094,
+          "cited": true
+        },
+        {
+          "n": 2,
+          "chunk_id": "pdf/13999998018cc53440310d94a26d1e8957e2277f.pdf::p105::c0",
+          "source": "pdf/13999998018cc53440310d94a26d1e8957e2277f.pdf",
+          "page": 105,
+          "rerank_score": 0.8993,
+          "cited": false
+        },
+        {
+          "n": 3,
+          "chunk_id": "pdf/13999998018cc53440310d94a26d1e8957e2277f.pdf::p104::c0",
+          "source": "pdf/13999998018cc53440310d94a26d1e8957e2277f.pdf",
+          "page": 104,
+          "rerank_score": 0.3717,
+          "cited": false
+        },
+        {
+          "n": 4,
+          "chunk_id": "pdf/13999998018cc53440310d94a26d1e8957e2277f.pdf::p5::c0",
+          "source": "pdf/13999998018cc53440310d94a26d1e8957e2277f.pdf",
+          "page": 5,
+          "rerank_score": -1.2247,
+          "cited": false
+        },
+        {
+          "n": 5,
+          "chunk_id": "pdf/13999998018cc53440310d94a26d1e8957e2277f.pdf::p61::c0",
+          "source": "pdf/13999998018cc53440310d94a26d1e8957e2277f.pdf",
+          "page": 61,
+          "rerank_score": -1.2698,
+          "cited": false
+        }
+      ],
+      "refused": false,
+      "context_match": 1.0,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 1.0,
+        "band": "high"
+      },
+      "judge_details": [],
+      "rounds": 0
+    },
+    {
+      "id": 19,
+      "question": "What share of Medallion's recreation loans are secured by boats?",
+      "answer": "19% [1]",
+      "sources": [
+        {
+          "n": 1,
+          "chunk_id": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf::p44::c0",
+          "source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+          "page": 44,
+          "rerank_score": 2.6435,
+          "cited": true
+        },
+        {
+          "n": 2,
+          "chunk_id": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf::p10::c0",
+          "source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+          "page": 10,
+          "rerank_score": 2.5125,
+          "cited": false
+        },
+        {
+          "n": 3,
+          "chunk_id": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf::p10::c1",
+          "source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+          "page": 10,
+          "rerank_score": 1.5592,
+          "cited": false
+        },
+        {
+          "n": 4,
+          "chunk_id": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf::p92::c0",
+          "source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+          "page": 92,
+          "rerank_score": 1.4159,
+          "cited": false
+        },
+        {
+          "n": 5,
+          "chunk_id": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf::p86::c0",
+          "source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+          "page": 86,
+          "rerank_score": -0.6636,
+          "cited": false
+        }
+      ],
+      "refused": false,
+      "context_match": 1.0,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 1.0,
+        "band": "high"
+      },
+      "judge_details": [],
+      "rounds": 0
+    },
+    {
+      "id": 20,
+      "question": "Which businesses did Downer exit to focus on Urban Services?",
+      "answer": "Mining and Hospitality [1]",
+      "sources": [
+        {
+          "n": 1,
+          "chunk_id": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md::r0::c4",
+          "source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md",
+          "page": null,
+          "rerank_score": 5.1665,
+          "cited": true
+        },
+        {
+          "n": 2,
+          "chunk_id": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md::r0::c12",
+          "source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md",
+          "page": null,
+          "rerank_score": 3.0482,
+          "cited": false
+        },
+        {
+          "n": 3,
+          "chunk_id": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md::r0::c401",
+          "source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md",
+          "page": null,
+          "rerank_score": 3.0223,
+          "cited": false
+        },
+        {
+          "n": 4,
+          "chunk_id": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md::r0::c11",
+          "source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md",
+          "page": null,
+          "rerank_score": 2.2308,
+          "cited": false
+        },
+        {
+          "n": 5,
+          "chunk_id": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md::r0::c388",
+          "source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md",
+          "page": null,
+          "rerank_score": 1.6971,
+          "cited": false
+        }
+      ],
+      "refused": false,
+      "context_match": 1.0,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 1.0,
+        "band": "high"
+      },
+      "judge_details": [
+        {
+          "sentence": "Mining and Hospitality [1]",
+          "judge_said": true,
+          "quote": "After successfully exiting the remaining non-core businesses (Mining and Hospitality)",
+          "quote_found": true
+        }
+      ],
+      "rounds": 0
+    },
+    {
+      "id": 21,
+      "question": "wat is the prepaymnt penalty on personl loan?",
+      "answer": "I could not find this in the documents.",
+      "sources": [
+        {
+          "n": 1,
+          "chunk_id": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf::p23::c1",
+          "source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+          "page": 23,
+          "rerank_score": -2.3862,
+          "cited": false
+        },
+        {
+          "n": 2,
+          "chunk_id": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf::p10::c0",
+          "source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+          "page": 10,
+          "rerank_score": -2.5233,
+          "cited": false
+        }
+      ],
+      "refused": true,
+      "context_match": 0.702,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": null,
+        "band": "refused"
+      },
+      "rounds": 0
+    },
+    {
+      "id": 22,
+      "question": "NPA days",
+      "answer": "I could not find this in the documents.",
+      "sources": [
+        {
+          "n": 1,
+          "chunk_id": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md::r0::c115",
+          "source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md",
+          "page": null,
+          "rerank_score": -1.945,
+          "cited": false
+        },
+        {
+          "n": 2,
+          "chunk_id": "docx/personal_loan_policy.docx::r0::c0",
+          "source": "docx/personal_loan_policy.docx",
+          "page": null,
+          "rerank_score": -3.6993,
+          "cited": false
+        }
+      ],
+      "refused": true,
+      "context_match": 0.757,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": null,
+        "band": "refused"
+      },
+      "rounds": 0
+    },
+    {
+      "id": 23,
+      "question": "loan ke liye minimum salary kitni chahiye?",
+      "answer": "I could not find this in the documents.",
+      "sources": [],
+      "refused": true,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": null,
+        "band": "refused"
+      }
+    },
+    {
+      "id": 24,
+      "question": "late EMI pe kitna charge lagta hai?",
+      "answer": "I could not find this in the documents.",
+      "sources": [],
+      "refused": true,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": null,
+        "band": "refused"
+      }
+    },
+    {
+      "id": 25,
+      "question": "How old do I have to be to borrow money?",
+      "answer": "You must be between 21 and 60 years old at the time of application [1].",
+      "sources": [
+        {
+          "n": 1,
+          "chunk_id": "docx/personal_loan_policy.docx::r0::c0",
+          "source": "docx/personal_loan_policy.docx",
+          "page": null,
+          "rerank_score": -2.4197,
+          "cited": true
+        }
+      ],
+      "refused": false,
+      "context_match": 0.698,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 0.879,
+        "band": "high"
+      },
+      "judge_details": [
+        {
+          "sentence": "You must be between 21 and 60 years old at the time of application [1].",
+          "judge_said": true,
+          "quote": "Applicant age must be between 21 and 60 years at the time of application.",
+          "quote_found": true
+        }
+      ],
+      "rounds": 1
+    },
+    {
+      "id": 26,
+      "question": "Can a freelancer with 2 years of business history get a personal loan?",
+      "answer": "I could not find this in the documents.",
+      "sources": [
+        {
+          "n": 1,
+          "chunk_id": "docx/personal_loan_policy.docx::r0::c0",
+          "source": "docx/personal_loan_policy.docx",
+          "page": null,
+          "rerank_score": -2.1456,
+          "cited": false
+        }
+      ],
+      "refused": true,
+      "context_match": 0.732,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": null,
+        "band": "refused"
+      },
+      "rounds": 0
+    },
+    {
+      "id": 27,
+      "question": "Cheryl Gonzles Kenya",
+      "answer": "I could not find this in the documents.",
+      "sources": [],
+      "refused": true,
+      "context_match": 0.5,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": null,
+        "band": "refused"
+      }
+    },
+    {
+      "id": 28,
+      "question": "Which Downer business was sold off in FY21?",
+      "answer": "The Laundries business was sold off in FY21. The Laundries business was sold to Adamantem Capital for \\$139.6 million, and Downer ceased to consolidate the Laundries business on 31 March 2021. [2]",
+      "sources": [
+        {
+          "n": 1,
+          "chunk_id": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md::r0::c393",
+          "source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md",
+          "page": null,
+          "rerank_score": 2.4169,
+          "cited": false
+        },
+        {
+          "n": 2,
+          "chunk_id": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md::r0::c352",
+          "source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md",
+          "page": null,
+          "rerank_score": 0.4701,
+          "cited": true
+        },
+        {
+          "n": 3,
+          "chunk_id": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md::r0::c398",
+          "source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md",
+          "page": null,
+          "rerank_score": 0.469,
+          "cited": false
+        },
+        {
+          "n": 4,
+          "chunk_id": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md::r0::c12",
+          "source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md",
+          "page": null,
+          "rerank_score": -0.1533,
+          "cited": false
+        },
+        {
+          "n": 5,
+          "chunk_id": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md::r0::c389",
+          "source": "markdown/0a61a353b1ea9fd9b8f63b60239634ca3007d58f.md",
+          "page": null,
+          "rerank_score": -0.1991,
+          "cited": false
+        }
+      ],
+      "refused": false,
+      "context_match": 1.0,
+      "faithfulness": null,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": 1.0,
+        "band": "medium"
+      },
+      "judge_details": [],
+      "judge_error": "judge reply was not valid JSON",
+      "judge_raw": "{\"results\": [{\"n\": 1, \"supported\": false, \"quote\": \"\"}, {\"n\": 2, \"supported\": true, \"quote\": \"On 2 December 2020, Downer entered into an agreement to sell 70% of its Laundries business to an Australian private equity firm, Adamantem Capital (Adamantem) for \\$139.6 million (net of transaction costs).\"}]}",
+      "rounds": 1
+    },
+    {
+      "id": 29,
+      "question": "What is the canteen menu at Demo Finance?",
+      "answer": "I could not find this in the documents.",
+      "sources": [
+        {
+          "n": 1,
+          "chunk_id": "docx/personal_loan_policy.docx::r0::c0",
+          "source": "docx/personal_loan_policy.docx",
+          "page": null,
+          "rerank_score": -4.3261,
+          "cited": false
+        }
+      ],
+      "refused": true,
+      "context_match": 0.459,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": null,
+        "band": "refused"
+      },
+      "rounds": 0
+    },
+    {
+      "id": 30,
+      "question": "What is the interest rate on a home loan?",
+      "answer": "I could not find this in the documents.",
+      "sources": [
+        {
+          "n": 1,
+          "chunk_id": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf::p40::c2",
+          "source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+          "page": 40,
+          "rerank_score": 0.7228,
+          "cited": false
+        },
+        {
+          "n": 2,
+          "chunk_id": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf::p45::c0",
+          "source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+          "page": 45,
+          "rerank_score": 0.4762,
+          "cited": false
+        },
+        {
+          "n": 3,
+          "chunk_id": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf::p10::c0",
+          "source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+          "page": 10,
+          "rerank_score": 0.4436,
+          "cited": false
+        },
+        {
+          "n": 4,
+          "chunk_id": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf::p40::c0",
+          "source": "pdf/1a12ef3f11a64e92eeca39e493a17d2860c014a6.pdf",
+          "page": 40,
+          "rerank_score": 0.3874,
+          "cited": false
+        },
+        {
+          "n": 5,
+          "chunk_id": "pdf/14fa568899745270c4ff2c10073f97f2c2e7764b.pdf::p66::c2",
+          "source": "pdf/14fa568899745270c4ff2c10073f97f2c2e7764b.pdf",
+          "page": 66,
+          "rerank_score": -0.5056,
+          "cited": false
+        }
+      ],
+      "refused": true,
+      "context_match": 1.0,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": null,
+        "band": "refused"
+      },
+      "rounds": 0
+    },
+    {
+      "id": 31,
+      "question": "What is the maximum credit card limit?",
+      "answer": "I could not find this in the documents.",
+      "sources": [
+        {
+          "n": 1,
+          "chunk_id": "docx/personal_loan_policy.docx::r0::c1",
+          "source": "docx/personal_loan_policy.docx",
+          "page": null,
+          "rerank_score": -1.5964,
+          "cited": false
+        },
+        {
+          "n": 2,
+          "chunk_id": "pdf/14fa568899745270c4ff2c10073f97f2c2e7764b.pdf::p115::c0",
+          "source": "pdf/14fa568899745270c4ff2c10073f97f2c2e7764b.pdf",
+          "page": 115,
+          "rerank_score": -4.4964,
+          "cited": false
+        }
+      ],
+      "refused": true,
+      "context_match": 0.8,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": null,
+        "band": "refused"
+      },
+      "rounds": 0
+    },
+    {
+      "id": 32,
+      "question": "Who is the CEO of Demo Finance Ltd?",
+      "answer": "I could not find this in the documents.",
+      "sources": [
+        {
+          "n": 1,
+          "chunk_id": "docx/personal_loan_policy.docx::r0::c0",
+          "source": "docx/personal_loan_policy.docx",
+          "page": null,
+          "rerank_score": -0.0411,
+          "cited": false
+        },
+        {
+          "n": 2,
+          "chunk_id": "img::images/loan_application_form_02_scanned.jpg::c0",
+          "source": "images/loan_application_form_02_scanned.jpg",
+          "page": null,
+          "rerank_score": -0.747,
+          "cited": false
+        },
+        {
+          "n": 3,
+          "chunk_id": "img::images/loan_application_form_01.png::c0",
+          "source": "images/loan_application_form_01.png",
+          "page": null,
+          "rerank_score": -1.1581,
+          "cited": false
+        },
+        {
+          "n": 4,
+          "chunk_id": "img::images/gold_loan_notice_scanned.pdf::p1::c0",
+          "source": "images/gold_loan_notice_scanned.pdf",
+          "page": 1,
+          "rerank_score": -1.2683,
+          "cited": false
+        },
+        {
+          "n": 5,
+          "chunk_id": "img::images/gold_loan_notice_scanned.pdf::p2::c0",
+          "source": "images/gold_loan_notice_scanned.pdf",
+          "page": 2,
+          "rerank_score": -1.9313,
+          "cited": false
+        }
+      ],
+      "refused": true,
+      "context_match": 0.995,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": null,
+        "band": "refused"
+      },
+      "rounds": 0
+    },
+    {
+      "id": 33,
+      "question": "How many branches does Demo Finance have in Kanpur?",
+      "answer": "I could not find this in the documents.",
+      "sources": [
+        {
+          "n": 1,
+          "chunk_id": "docx/personal_loan_policy.docx::r0::c0",
+          "source": "docx/personal_loan_policy.docx",
+          "page": null,
+          "rerank_score": -1.2691,
+          "cited": false
+        },
+        {
+          "n": 2,
+          "chunk_id": "img::images/gold_loan_notice_scanned.pdf::p2::c0",
+          "source": "images/gold_loan_notice_scanned.pdf",
+          "page": 2,
+          "rerank_score": -2.5269,
+          "cited": false
+        },
+        {
+          "n": 3,
+          "chunk_id": "img::images/gold_loan_notice_scanned.pdf::p1::c0",
+          "source": "images/gold_loan_notice_scanned.pdf",
+          "page": 1,
+          "rerank_score": -2.9189,
+          "cited": false
+        }
+      ],
+      "refused": true,
+      "context_match": 0.841,
+      "faithfulness": 1.0,
+      "unsupported": [],
+      "rule_problems": [],
+      "confidence": {
+        "value": null,
+        "band": "refused"
+      },
+      "rounds": 0
+    }
+  ]
+}
